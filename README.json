@@ -14,11 +14,11 @@
             "id": 58043886,
             "language": "Astro",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-28T18:31:30Z",
-            "open_issues": 165,
+            "last_commit": "2026-11-30T03:49:37Z",
+            "open_issues": 167,
             "owner": "NixOS",
             "repo": "nix.dev",
-            "stars": 4071,
+            "stars": 4073,
             "topics": [
               "cookbook",
               "documentation",
@@ -78,7 +78,7 @@
             "open_issues": 30,
             "owner": "nix-community",
             "repo": "awesome-nix",
-            "stars": 5568,
+            "stars": 5566,
             "topics": [
               "awesome",
               "awesome-list",
@@ -101,7 +101,7 @@
             "id": 512942885,
             "language": "Nix",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-16T02:15:24Z",
+            "last_commit": "2026-11-30T04:00:17Z",
             "open_issues": 11,
             "owner": "the-nix-way",
             "repo": "dev-templates",
@@ -130,7 +130,7 @@
             "open_issues": 45,
             "owner": "DeterminateSystems",
             "repo": "zero-to-nix",
-            "stars": 1296,
+            "stars": 1297,
             "topics": [
               "documentation",
               "flakes",
@@ -224,7 +224,7 @@
             "open_issues": 7,
             "owner": "Gabriella439",
             "repo": "nixos-in-production",
-            "stars": 668,
+            "stars": 669,
             "topics": []
           },
           "title": "nixos-in-production",
@@ -269,7 +269,7 @@
                 "open_issues": 2,
                 "owner": "mikeroyal",
                 "repo": "NixOS-Guide",
-                "stars": 1148,
+                "stars": 1146,
                 "topics": [
                   "apple-silicon",
                   "declarative-language",
@@ -437,7 +437,7 @@
             "open_issues": 0,
             "owner": "ryan4yin",
             "repo": "nix-config",
-            "stars": 2128,
+            "stars": 2127,
             "topics": [
               "dotfiles",
               "hyprland",
@@ -470,7 +470,7 @@
             "open_issues": 29,
             "owner": "dustinlyons",
             "repo": "nixos-config",
-            "stars": 3653,
+            "stars": 3654,
             "topics": [
               "agenix",
               "dotfiles",
@@ -500,7 +500,7 @@
             "id": 8497338,
             "language": "Janet",
             "license": "MIT",
-            "last_commit": "2026-11-29T07:54:41Z",
+            "last_commit": "2026-11-30T07:23:35Z",
             "open_issues": 0,
             "owner": "hlissner",
             "repo": "dotfiles",
@@ -526,7 +526,7 @@
             "id": 261367423,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-23T17:45:45Z",
+            "last_commit": "2026-11-30T04:47:08Z",
             "open_issues": 14,
             "owner": "mitchellh",
             "repo": "nixos-config",
@@ -547,8 +547,8 @@
             "id": 276564920,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-28T05:19:18Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-29T18:52:18Z",
+            "open_issues": 1,
             "owner": "kclejeune",
             "repo": "system",
             "stars": 538,
@@ -642,7 +642,7 @@
             "id": 308058804,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T09:24:19Z",
+            "last_commit": "2026-11-29T10:35:18Z",
             "open_issues": 7,
             "owner": "NobbZ",
             "repo": "nixos-config",
@@ -728,11 +728,11 @@
             "id": 4542716,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T09:41:33Z",
-            "open_issues": 23154,
+            "last_commit": "2026-11-30T10:51:42Z",
+            "open_issues": 23233,
             "owner": "NixOS",
             "repo": "nixpkgs",
-            "stars": 26992,
+            "stars": 27004,
             "topics": [
               "hacktoberfest",
               "linux",
@@ -755,11 +755,11 @@
             "id": 250712577,
             "language": "Elm",
             "license": "MIT",
-            "last_commit": "2026-11-28T20:11:24Z",
-            "open_issues": 200,
+            "last_commit": "2026-11-29T16:59:07Z",
+            "open_issues": 201,
             "owner": "NixOS",
             "repo": "nixos-search",
-            "stars": 604,
+            "stars": 605,
             "topics": [
               "elasticsearch",
               "elm",
@@ -780,7 +780,7 @@
             "id": 570835970,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-27T01:07:45Z",
+            "last_commit": "2026-11-30T01:10:13Z",
             "open_issues": 22,
             "owner": "nix-community",
             "repo": "noogle",
@@ -864,7 +864,7 @@
             "id": 444581688,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T12:54:05Z",
+            "last_commit": "2026-11-29T13:14:57Z",
             "open_issues": 17,
             "owner": "ekstranix",
             "repo": "home-manager-option-search",
@@ -1025,7 +1025,7 @@
             "open_issues": 450,
             "owner": "DeterminateSystems",
             "repo": "nix-installer",
-            "stars": 3729,
+            "stars": 3730,
             "topics": [
               "docker",
               "fedora",
@@ -1055,11 +1055,11 @@
             "id": 438066095,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-28T11:56:05Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T20:42:13Z",
+            "open_issues": 5,
             "owner": "nix-community",
             "repo": "nixos-apple-silicon",
-            "stars": 1734,
+            "stars": 1735,
             "topics": []
           },
           "title": "nixos-apple-silicon",
@@ -1080,7 +1080,7 @@
             "open_issues": 109,
             "owner": "nix-community",
             "repo": "nixos-anywhere",
-            "stars": 3620,
+            "stars": 3623,
             "topics": [
               "build-with-buildbot",
               "deployment",
@@ -1123,7 +1123,7 @@
             "id": 336990093,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-23T04:58:05Z",
+            "last_commit": "2026-11-30T05:26:09Z",
             "open_issues": 72,
             "owner": "DavHau",
             "repo": "nix-portable",
@@ -1184,7 +1184,7 @@
             "id": 486343816,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T02:49:00Z",
+            "last_commit": "2026-11-29T17:28:16Z",
             "open_issues": 7,
             "owner": "astro",
             "repo": "nix-openwrt-imagebuilder",
@@ -1489,7 +1489,7 @@
             "id": 982902962,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:55:09Z",
+            "last_commit": "2026-11-29T12:50:15Z",
             "open_issues": 2,
             "owner": "wimpysworld",
             "repo": "nothing-but-nix",
@@ -1582,11 +1582,11 @@
             "id": 299387376,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T13:03:00Z",
+            "last_commit": "2026-11-30T02:00:52Z",
             "open_issues": 139,
             "owner": "serokell",
             "repo": "deploy-rs",
-            "stars": 2462,
+            "stars": 2463,
             "topics": [
               "deployment",
               "flakes",
@@ -1614,7 +1614,7 @@
             "open_issues": 131,
             "owner": "nix-community",
             "repo": "colmena",
-            "stars": 2468,
+            "stars": 2469,
             "topics": [
               "deployment",
               "nix",
@@ -1635,11 +1635,11 @@
             "id": 576571904,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-29T08:33:27Z",
-            "open_issues": 61,
+            "last_commit": "2026-11-30T08:05:57Z",
+            "open_issues": 62,
             "owner": "nlewo",
             "repo": "comin",
-            "stars": 1229,
+            "stars": 1231,
             "topics": [
               "cicd",
               "continuous-deployment",
@@ -1811,7 +1811,7 @@
             "open_issues": 28,
             "owner": "hall",
             "repo": "kubenix",
-            "stars": 529,
+            "stars": 530,
             "topics": [
               "helm",
               "kube",
@@ -2076,7 +2076,7 @@
             "open_issues": 49,
             "owner": "microvm-nix",
             "repo": "microvm.nix",
-            "stars": 3122,
+            "stars": 3124,
             "topics": [
               "cloud-hypervisor",
               "crosvm",
@@ -2094,27 +2094,6 @@
             ]
           },
           "title": "microvm",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
-          "description": "The Proxmox Hypervisor, on NixOS. ❗️AGPL-3.0",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "The Proxmox Hypervisor, on NixOS [maintainers=@camillemndn @julienmalka] ",
-            "homepage": null,
-            "id": 759401680,
-            "language": "Nix",
-            "license": "AGPL-3.0",
-            "last_commit": "2026-11-26T23:18:39Z",
-            "open_issues": 35,
-            "owner": "SaumonNet",
-            "repo": "proxmox-nixos",
-            "stars": 1431,
-            "topics": []
-          },
-          "title": "proxmox-nixos",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -2138,6 +2117,27 @@
             ]
           },
           "title": "nixos-shell",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
+          "description": "The Proxmox Hypervisor, on NixOS. ❗️AGPL-3.0",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "The Proxmox Hypervisor, on NixOS [maintainers=@camillemndn @julienmalka] ",
+            "homepage": null,
+            "id": 759401680,
+            "language": "Nix",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-11-30T07:37:19Z",
+            "open_issues": 35,
+            "owner": "SaumonNet",
+            "repo": "proxmox-nixos",
+            "stars": 1431,
+            "topics": []
+          },
+          "title": "proxmox-nixos",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -2186,7 +2186,7 @@
             "open_issues": 9,
             "owner": "AshleyYakeley",
             "repo": "NixVirt",
-            "stars": 413,
+            "stars": 412,
             "topics": []
           },
           "title": "NixVirt",
@@ -2292,8 +2292,8 @@
             "id": 2928164,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-10-30T21:45:08Z",
-            "open_issues": 154,
+            "last_commit": "2026-11-30T01:22:27Z",
+            "open_issues": 155,
             "owner": "NixOS",
             "repo": "patchelf",
             "stars": 4279,
@@ -2334,6 +2334,31 @@
         },
         {
           "children": [],
+          "description": "A formatter for Nix code, intended to easily apply a uniform style. MPL-2.0",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "The official formatter for Nix code",
+            "homepage": null,
+            "id": 143292270,
+            "language": "Haskell",
+            "license": "MPL-2.0",
+            "last_commit": "2026-11-29T16:10:01Z",
+            "open_issues": 24,
+            "owner": "NixOS",
+            "repo": "nixfmt",
+            "stars": 1644,
+            "topics": [
+              "formatter",
+              "haskell",
+              "nix"
+            ]
+          },
+          "title": "nixfmt",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
           "description": "One CLI to format the code tree, using formatters such as alejandra, prettier, etc. MIT",
           "node_type": "item",
           "repo_info": {
@@ -2360,31 +2385,6 @@
         },
         {
           "children": [],
-          "description": "A formatter for Nix code, intended to easily apply a uniform style. MPL-2.0",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "The official formatter for Nix code",
-            "homepage": null,
-            "id": 143292270,
-            "language": "Haskell",
-            "license": "MPL-2.0",
-            "last_commit": "2026-11-29T08:40:27Z",
-            "open_issues": 26,
-            "owner": "NixOS",
-            "repo": "nixfmt",
-            "stars": 1643,
-            "topics": [
-              "formatter",
-              "haskell",
-              "nix"
-            ]
-          },
-          "title": "nixfmt",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
           "description": "Better output for `nix`, `nixos-rebuild`, `home-manager` and nix-darwin CLI leveraging `dix` and `nix-output-monitor`. ❗️EUPL-1.2",
           "node_type": "item",
           "repo_info": {
@@ -2395,10 +2395,10 @@
             "language": "Rust",
             "license": "EUPL-1.2",
             "last_commit": "2026-11-28T23:23:59Z",
-            "open_issues": 86,
+            "open_issues": 85,
             "owner": "nix-community",
             "repo": "nh",
-            "stars": 3414,
+            "stars": 3416,
             "topics": [
               "home-manager",
               "nix",
@@ -2470,11 +2470,11 @@
             "id": 319892982,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-22T11:00:58Z",
+            "last_commit": "2026-11-30T07:09:57Z",
             "open_issues": 10,
             "owner": "nix-community",
             "repo": "nix-index-database",
-            "stars": 632,
+            "stars": 633,
             "topics": []
           },
           "title": "nix-index-database",
@@ -2491,7 +2491,7 @@
             "id": 590605980,
             "language": "Rust",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-27T08:53:48Z",
+            "last_commit": "2026-11-30T08:54:32Z",
             "open_issues": 30,
             "owner": "nix-community",
             "repo": "nix-init",
@@ -2508,6 +2508,29 @@
             ]
           },
           "title": "nix-init",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
+          "description": "A modern, delicious implementation of the Nix package manager, focused on correctness, usability, and growth. ❗️LGPL-2.1",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "[MIRROR, PRs ok! Issues: https://git.lix.systems/lix-project/lix/issues] A modern, delicious implementation of the Nix package manager, focused on correctness, usability, and growth — and committed to doing right by its community",
+            "homepage": "https://git.lix.systems/lix-project/lix",
+            "id": 763269749,
+            "language": "C++",
+            "license": "LGPL-2.1",
+            "last_commit": "2026-11-30T01:44:49Z",
+            "open_issues": 1,
+            "owner": "lix-project",
+            "repo": "lix",
+            "stars": 660,
+            "topics": [
+              "nix"
+            ]
+          },
+          "title": "lix",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -2575,29 +2598,6 @@
         },
         {
           "children": [],
-          "description": "A modern, delicious implementation of the Nix package manager, focused on correctness, usability, and growth. ❗️LGPL-2.1",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "[MIRROR, PRs ok! Issues: https://git.lix.systems/lix-project/lix/issues] A modern, delicious implementation of the Nix package manager, focused on correctness, usability, and growth — and committed to doing right by its community",
-            "homepage": "https://git.lix.systems/lix-project/lix",
-            "id": 763269749,
-            "language": "C++",
-            "license": "LGPL-2.1",
-            "last_commit": "2026-11-28T19:24:48Z",
-            "open_issues": 1,
-            "owner": "lix-project",
-            "repo": "lix",
-            "stars": 660,
-            "topics": [
-              "nix"
-            ]
-          },
-          "title": "lix",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
           "description": "A blazingly fast tool to diff Nix related things. ❗️GPL-3.0",
           "node_type": "item",
           "repo_info": {
@@ -2607,11 +2607,11 @@
             "id": 977527007,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T12:17:04Z",
+            "last_commit": "2026-11-30T09:33:33Z",
             "open_issues": 4,
             "owner": "manic-systems",
             "repo": "dix",
-            "stars": 383,
+            "stars": 384,
             "topics": [
               "derivation",
               "nix",
@@ -2685,7 +2685,7 @@
             "open_issues": 13,
             "owner": "DeterminateSystems",
             "repo": "flake-checker",
-            "stars": 371,
+            "stars": 372,
             "topics": [
               "flakes",
               "nix"
@@ -2934,6 +2934,37 @@
         },
         {
           "children": [],
+          "description": "A command-line tool for patching shell scripts inspired by resholve. MPL-2.0",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "A command-line tool for patching shell scripts inspired by resholve [maintainer=@figsoda]",
+            "homepage": null,
+            "id": 570759282,
+            "language": "Rust",
+            "license": "MPL-2.0",
+            "last_commit": "2026-11-30T00:52:05Z",
+            "open_issues": 4,
+            "owner": "nix-community",
+            "repo": "patsh",
+            "stars": 58,
+            "topics": [
+              "bash",
+              "dependencies",
+              "dependency",
+              "nix",
+              "nixpkgs",
+              "patch",
+              "patchelf",
+              "rust",
+              "shell"
+            ]
+          },
+          "title": "patsh",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
           "description": "A tool to explain why two Nix derivations differ. BSD-3",
           "node_type": "item",
           "repo_info": {
@@ -2947,7 +2978,7 @@
             "open_issues": 15,
             "owner": "Gabriella439",
             "repo": "nix-diff",
-            "stars": 508,
+            "stars": 509,
             "topics": []
           },
           "title": "nix-diff",
@@ -3016,8 +3047,8 @@
             "id": 837675031,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-04T13:28:16Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-30T10:23:31Z",
+            "open_issues": 4,
             "owner": "ocfox",
             "repo": "nixpkgs-tracker",
             "stars": 190,
@@ -3049,37 +3080,6 @@
             ]
           },
           "title": "nixpkgs-lint",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
-          "description": "A command-line tool for patching shell scripts inspired by resholve. MPL-2.0",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "A command-line tool for patching shell scripts inspired by resholve [maintainer=@figsoda]",
-            "homepage": null,
-            "id": 570759282,
-            "language": "Rust",
-            "license": "MPL-2.0",
-            "last_commit": "2026-11-28T11:42:59Z",
-            "open_issues": 5,
-            "owner": "nix-community",
-            "repo": "patsh",
-            "stars": 58,
-            "topics": [
-              "bash",
-              "dependencies",
-              "dependency",
-              "nix",
-              "nixpkgs",
-              "patch",
-              "patchelf",
-              "rust",
-              "shell"
-            ]
-          },
-          "title": "patsh",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -3231,6 +3231,27 @@
         },
         {
           "children": [],
+          "description": "Alternate nix substitution. ❗️GPL-2.0",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "alternate nix substitution",
+            "homepage": null,
+            "id": 756735122,
+            "language": "Go",
+            "license": "GPL-2.0",
+            "last_commit": "2026-11-01T00:25:12Z",
+            "open_issues": 1,
+            "owner": "dnr",
+            "repo": "styx",
+            "stars": 224,
+            "topics": []
+          },
+          "title": "styx (dnr)",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
           "description": "A script to achieve automatically following all flake inputs for Nix. MIT",
           "node_type": "item",
           "repo_info": {
@@ -3252,27 +3273,6 @@
             ]
           },
           "title": "nix-auto-follow",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
-          "description": "Alternate nix substitution. ❗️GPL-2.0",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "alternate nix substitution",
-            "homepage": null,
-            "id": 756735122,
-            "language": "Go",
-            "license": "GPL-2.0",
-            "last_commit": "2026-11-01T00:25:12Z",
-            "open_issues": 1,
-            "owner": "dnr",
-            "repo": "styx",
-            "stars": 224,
-            "topics": []
-          },
-          "title": "styx (dnr)",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -3949,11 +3949,11 @@
             "id": 1022026685,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T08:18:14Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-30T09:10:50Z",
+            "open_issues": 40,
             "owner": "numtide",
             "repo": "llm-agents.nix",
-            "stars": 2341,
+            "stars": 2344,
             "topics": []
           },
           "title": "llm-agents.nix",
@@ -4039,7 +4039,7 @@
             "open_issues": 5,
             "owner": "Kyure-A",
             "repo": "agent-skills-nix",
-            "stars": 291,
+            "stars": 292,
             "topics": [
               "agent-skills",
               "claude-skills",
@@ -4061,7 +4061,7 @@
             "id": 1115522538,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T06:17:11Z",
+            "last_commit": "2026-11-30T06:56:40Z",
             "open_issues": 0,
             "owner": "YPares",
             "repo": "rigup.nix",
@@ -4135,11 +4135,11 @@
             "id": 526363266,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T23:23:45Z",
-            "open_issues": 466,
+            "last_commit": "2026-11-29T17:49:22Z",
+            "open_issues": 468,
             "owner": "jetify-com",
             "repo": "devbox",
-            "stars": 12490,
+            "stars": 12492,
             "topics": [
               "build-system",
               "build-tool",
@@ -4169,10 +4169,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:20:51Z",
-            "open_issues": 408,
+            "open_issues": 409,
             "owner": "cachix",
             "repo": "devenv",
-            "stars": 7863,
+            "stars": 7865,
             "topics": [
               "developer-tools",
               "devenv",
@@ -4197,7 +4197,7 @@
             "open_issues": 475,
             "owner": "flox",
             "repo": "flox",
-            "stars": 4223,
+            "stars": 4224,
             "topics": [
               "developer-tools",
               "development-environment",
@@ -4222,8 +4222,8 @@
             "id": 211264092,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-29T02:10:13Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-30T04:28:36Z",
+            "open_issues": 13,
             "owner": "nix-community",
             "repo": "nix-direnv",
             "stars": 2834,
@@ -4246,11 +4246,11 @@
             "id": 125632049,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:42:56Z",
-            "open_issues": 79,
+            "last_commit": "2026-11-30T01:07:42Z",
+            "open_issues": 76,
             "owner": "Mic92",
             "repo": "nixpkgs-review",
-            "stars": 651,
+            "stars": 652,
             "topics": [
               "build-with-buildbot",
               "hacktoberfest",
@@ -4271,8 +4271,8 @@
             "id": 638852262,
             "language": "C++",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-28T21:45:20Z",
-            "open_issues": 109,
+            "last_commit": "2026-11-30T05:14:09Z",
+            "open_issues": 110,
             "owner": "nix-community",
             "repo": "nixd",
             "stars": 1525,
@@ -4317,8 +4317,8 @@
             "id": 313000048,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-23T08:47:27Z",
-            "open_issues": 13,
+            "last_commit": "2026-11-30T08:43:37Z",
+            "open_issues": 15,
             "owner": "nix-community",
             "repo": "nix-ld",
             "stars": 1752,
@@ -4328,55 +4328,6 @@
             ]
           },
           "title": "nix-ld",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
-          "description": "Combine the power of nix-eval-jobs with nix-output-monitor to speed-up your evaluation and building process. MIT",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "Combine the power of nix-eval-jobs with nix-output-monitor to speed-up your evaluation and building process.",
-            "homepage": null,
-            "id": 688842677,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-22T12:37:43Z",
-            "open_issues": 7,
-            "owner": "Mic92",
-            "repo": "nix-fast-build",
-            "stars": 576,
-            "topics": [
-              "build-with-buildbot",
-              "managed-by-renovate"
-            ]
-          },
-          "title": "nix-fast-build",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
-          "description": "A Nix parser written in Rust. MIT",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "A Nix parser written in Rust [maintainer=@philiptaron]",
-            "homepage": null,
-            "id": 144383474,
-            "language": "Nix",
-            "license": "MIT",
-            "last_commit": "2026-10-31T02:34:58Z",
-            "open_issues": 12,
-            "owner": "NixOS",
-            "repo": "rnix-parser",
-            "stars": 498,
-            "topics": [
-              "nix",
-              "parser",
-              "rust"
-            ]
-          },
-          "title": "rnix-parser",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -4456,6 +4407,55 @@
         },
         {
           "children": [],
+          "description": "Combine the power of nix-eval-jobs with nix-output-monitor to speed-up your evaluation and building process. MIT",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "Combine the power of nix-eval-jobs with nix-output-monitor to speed-up your evaluation and building process.",
+            "homepage": null,
+            "id": 688842677,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-29T12:32:58Z",
+            "open_issues": 8,
+            "owner": "Mic92",
+            "repo": "nix-fast-build",
+            "stars": 577,
+            "topics": [
+              "build-with-buildbot",
+              "managed-by-renovate"
+            ]
+          },
+          "title": "nix-fast-build",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
+          "description": "A Nix parser written in Rust. MIT",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "A Nix parser written in Rust [maintainer=@philiptaron]",
+            "homepage": null,
+            "id": 144383474,
+            "language": "Nix",
+            "license": "MIT",
+            "last_commit": "2026-10-31T02:34:58Z",
+            "open_issues": 12,
+            "owner": "NixOS",
+            "repo": "rnix-parser",
+            "stars": 498,
+            "topics": [
+              "nix",
+              "parser",
+              "rust"
+            ]
+          },
+          "title": "rnix-parser",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
           "description": "`mkShell` with extra bits and a toml config option to be able to onboard non-nix users. MIT",
           "node_type": "item",
           "repo_info": {
@@ -4481,6 +4481,35 @@
         },
         {
           "children": [],
+          "description": "Generate a NixOS config from a Docker Compose project. MIT",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "Generate a NixOS config from a Docker Compose project.",
+            "homepage": null,
+            "id": 712686667,
+            "language": "Go",
+            "license": "MIT",
+            "last_commit": "2026-11-23T18:03:20Z",
+            "open_issues": 15,
+            "owner": "aksiksi",
+            "repo": "compose2nix",
+            "stars": 919,
+            "topics": [
+              "containers",
+              "docker",
+              "docker-compose",
+              "nix",
+              "nixos",
+              "podman",
+              "podman-compose"
+            ]
+          },
+          "title": "compose2nix",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
           "description": "Nix binary cache implemented in Rust. ❗Unlicensed",
           "node_type": "item",
           "repo_info": {
@@ -4490,11 +4519,11 @@
             "id": 592082640,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T19:54:18Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-29T16:04:03Z",
+            "open_issues": 47,
             "owner": "nix-community",
             "repo": "harmonia",
-            "stars": 665,
+            "stars": 666,
             "topics": [
               "build-with-buildbot"
             ]
@@ -4652,35 +4681,6 @@
         },
         {
           "children": [],
-          "description": "Generate a NixOS config from a Docker Compose project. MIT",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "Generate a NixOS config from a Docker Compose project.",
-            "homepage": null,
-            "id": 712686667,
-            "language": "Go",
-            "license": "MIT",
-            "last_commit": "2026-11-23T18:03:20Z",
-            "open_issues": 15,
-            "owner": "aksiksi",
-            "repo": "compose2nix",
-            "stars": 919,
-            "topics": [
-              "containers",
-              "docker",
-              "docker-compose",
-              "nix",
-              "nixos",
-              "podman",
-              "podman-compose"
-            ]
-          },
-          "title": "compose2nix",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
           "description": "A much better `nix-shell` for development that augments direnv. Apache-2",
           "node_type": "item",
           "repo_info": {
@@ -4711,14 +4711,39 @@
             "id": 109342193,
             "language": "Haskell",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-29T03:12:25Z",
-            "open_issues": 135,
+            "last_commit": "2026-11-30T02:13:41Z",
+            "open_issues": 132,
             "owner": "NixOS",
             "repo": "nixpkgs-update",
             "stars": 631,
             "topics": []
           },
           "title": "nixpkgs-update",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
+          "description": "Easy dependency management for Nix projects with package pinning. MIT",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "Easy dependency management for Nix projects",
+            "homepage": "https://github.com/nmattia/niv",
+            "id": 166296150,
+            "language": "Haskell",
+            "license": "MIT",
+            "last_commit": "2026-11-24T13:17:38Z",
+            "open_issues": 87,
+            "owner": "nmattia",
+            "repo": "niv",
+            "stars": 1869,
+            "topics": [
+              "nix",
+              "package-manager",
+              "versioning"
+            ]
+          },
+          "title": "niv",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -4736,7 +4761,7 @@
             "open_issues": 21,
             "owner": "numtide",
             "repo": "flake-utils",
-            "stars": 1661,
+            "stars": 1662,
             "topics": [
               "flake",
               "nix",
@@ -4816,8 +4841,8 @@
             "id": 701545077,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-23T11:59:29Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-30T04:05:07Z",
+            "open_issues": 11,
             "owner": "a-kenji",
             "repo": "flake-edit",
             "stars": 113,
@@ -4862,31 +4887,6 @@
         },
         {
           "children": [],
-          "description": "Easy dependency management for Nix projects with package pinning. MIT",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "Easy dependency management for Nix projects",
-            "homepage": "https://github.com/nmattia/niv",
-            "id": 166296150,
-            "language": "Haskell",
-            "license": "MIT",
-            "last_commit": "2026-11-24T13:17:38Z",
-            "open_issues": 87,
-            "owner": "nmattia",
-            "repo": "niv",
-            "stars": 1869,
-            "topics": [
-              "nix",
-              "package-manager",
-              "versioning"
-            ]
-          },
-          "title": "niv",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
           "description": "Generate nix sources expr for the latest version of packages. MIT",
           "node_type": "item",
           "repo_info": {
@@ -4900,7 +4900,7 @@
             "open_issues": 20,
             "owner": "berberman",
             "repo": "nvfetcher",
-            "stars": 316,
+            "stars": 317,
             "topics": [
               "cli",
               "flakes",
@@ -5048,7 +5048,7 @@
             "open_issues": 14,
             "owner": "lilyinstarlight",
             "repo": "zmk-nix",
-            "stars": 176,
+            "stars": 177,
             "topics": []
           },
           "title": "zmk-nix",
@@ -5130,6 +5130,27 @@
         },
         {
           "children": [],
+          "description": "Develop Zephyr projects using Nix. MIT",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "Develop Zephyr projects using Nix [maintainer=@adisbladis,@otavio]",
+            "homepage": null,
+            "id": 753393071,
+            "language": "Nix",
+            "license": "MIT",
+            "last_commit": "2026-11-25T18:53:45Z",
+            "open_issues": 2,
+            "owner": "nix-community",
+            "repo": "zephyr-nix",
+            "stars": 93,
+            "topics": []
+          },
+          "title": "zephyr-nix",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
           "description": "Zellij Nix Environment. MIT",
           "node_type": "item",
           "repo_info": {
@@ -5139,7 +5160,7 @@
             "id": 341696812,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T06:51:42Z",
+            "last_commit": "2026-11-30T05:54:51Z",
             "open_issues": 11,
             "owner": "a-kenji",
             "repo": "zellij-nix",
@@ -5297,27 +5318,6 @@
             ]
           },
           "title": "templates",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
-          "description": "Develop Zephyr projects using Nix. MIT",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "Develop Zephyr projects using Nix [maintainer=@adisbladis,@otavio]",
-            "homepage": null,
-            "id": 753393071,
-            "language": "Nix",
-            "license": "MIT",
-            "last_commit": "2026-11-25T18:53:45Z",
-            "open_issues": 2,
-            "owner": "nix-community",
-            "repo": "zephyr-nix",
-            "stars": 93,
-            "topics": []
-          },
-          "title": "zephyr-nix",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -6371,10 +6371,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-29T00:00:09Z",
-            "open_issues": 172,
+            "open_issues": 174,
             "owner": "nickel-lang",
             "repo": "nickel",
-            "stars": 3040,
+            "stars": 3044,
             "topics": [
               "configuration",
               "configuration-language",
@@ -6398,8 +6398,8 @@
             "id": 130384443,
             "language": "Nix",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T07:52:55Z",
-            "open_issues": 33,
+            "last_commit": "2026-11-30T10:49:41Z",
+            "open_issues": 31,
             "owner": "ican-group",
             "repo": "haskell.nix",
             "stars": 634,
@@ -6454,11 +6454,11 @@
             "id": 325973252,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:10:46Z",
+            "last_commit": "2026-11-29T10:05:36Z",
             "open_issues": 26,
             "owner": "oxalica",
             "repo": "rust-overlay",
-            "stars": 1592,
+            "stars": 1593,
             "topics": [
               "nix",
               "nix-flakes",
@@ -6507,11 +6507,11 @@
             "id": 326285915,
             "language": "Nix",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T15:56:32Z",
-            "open_issues": 40,
+            "last_commit": "2026-11-29T15:36:15Z",
+            "open_issues": 41,
             "owner": "nix-community",
             "repo": "fenix",
-            "stars": 1147,
+            "stars": 1148,
             "topics": [
               "flake",
               "flakes",
@@ -6556,7 +6556,7 @@
             "id": 153979299,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T01:04:52Z",
+            "last_commit": "2026-11-30T01:52:12Z",
             "open_issues": 32,
             "owner": "tadfisher",
             "repo": "android-nixpkgs",
@@ -6626,7 +6626,7 @@
             "id": 356708265,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-28T14:48:20Z",
+            "last_commit": "2026-11-29T14:48:35Z",
             "open_issues": 5,
             "owner": "90-008",
             "repo": "nix-cargo-integration",
@@ -6683,7 +6683,7 @@
             "open_issues": 41,
             "owner": "srid",
             "repo": "haskell-flake",
-            "stars": 241,
+            "stars": 242,
             "topics": [
               "flake-parts",
               "haskell",
@@ -6720,23 +6720,28 @@
         },
         {
           "children": [],
-          "description": "Tvix - A Rust implementation of Nix. ❗️GPL-3.0",
+          "description": "Build Rust packages directly from `Cargo.lock`. MIT",
           "node_type": "item",
           "repo_info": {
             "archived": false,
-            "description": "Tvix - A Rust implementation of Nix. Read-only mirror of https://code.tvl.fyi/tree/tvix",
+            "description": "Build Rust projects in Nix - no configuration, no code generation, no IFD, sandbox friendly.",
             "homepage": null,
-            "id": 596191386,
-            "language": "Rust",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-11T10:47:13Z",
-            "open_issues": 0,
-            "owner": "tvlfyi",
-            "repo": "tvix",
-            "stars": 1125,
-            "topics": []
+            "id": 191750015,
+            "language": "Nix",
+            "license": "MIT",
+            "last_commit": "2026-11-24T10:12:20Z",
+            "open_issues": 66,
+            "owner": "nix-community",
+            "repo": "naersk",
+            "stars": 1023,
+            "topics": [
+              "cargo",
+              "crates",
+              "nix",
+              "rust-lang"
+            ]
           },
-          "title": "tvix",
+          "title": "naersk",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -6787,28 +6792,23 @@
         },
         {
           "children": [],
-          "description": "Build Rust packages directly from `Cargo.lock`. MIT",
+          "description": "Tvix - A Rust implementation of Nix. ❗️GPL-3.0",
           "node_type": "item",
           "repo_info": {
             "archived": false,
-            "description": "Build Rust projects in Nix - no configuration, no code generation, no IFD, sandbox friendly.",
+            "description": "Tvix - A Rust implementation of Nix. Read-only mirror of https://code.tvl.fyi/tree/tvix",
             "homepage": null,
-            "id": 191750015,
-            "language": "Nix",
-            "license": "MIT",
-            "last_commit": "2026-11-24T10:12:20Z",
-            "open_issues": 65,
-            "owner": "nix-community",
-            "repo": "naersk",
-            "stars": 1023,
-            "topics": [
-              "cargo",
-              "crates",
-              "nix",
-              "rust-lang"
-            ]
+            "id": 596191386,
+            "language": "Rust",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-29T16:00:53Z",
+            "open_issues": 0,
+            "owner": "tvlfyi",
+            "repo": "tvix",
+            "stars": 1125,
+            "topics": []
           },
-          "title": "naersk",
+          "title": "tvix",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -7108,7 +7108,7 @@
                 "id": 192372472,
                 "language": "Nix",
                 "license": "MIT",
-                "last_commit": "2026-11-29T06:53:54Z",
+                "last_commit": "2026-11-30T08:03:13Z",
                 "open_issues": 187,
                 "owner": "nix-community",
                 "repo": "poetry2nix",
@@ -7788,10 +7788,10 @@
             "language": "Nix",
             "license": "MIT",
             "last_commit": "2026-11-28T22:13:23Z",
-            "open_issues": 995,
+            "open_issues": 997,
             "owner": "nix-community",
             "repo": "home-manager",
-            "stars": 10569,
+            "stars": 10574,
             "topics": [
               "dotfiles",
               "nix",
@@ -7843,8 +7843,8 @@
             "id": 51292491,
             "language": "Nix",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-26T11:16:44Z",
-            "open_issues": 345,
+            "last_commit": "2026-11-29T13:31:30Z",
+            "open_issues": 347,
             "owner": "NixOS",
             "repo": "nixos-hardware",
             "stars": 3373,
@@ -7865,10 +7865,10 @@
             "language": "Nix",
             "license": "MIT",
             "last_commit": "2026-11-27T03:05:28Z",
-            "open_issues": 486,
+            "open_issues": 487,
             "owner": "nix-darwin",
             "repo": "nix-darwin",
-            "stars": 6103,
+            "stars": 6106,
             "topics": [
               "darwin",
               "dotfiles",
@@ -7890,11 +7890,11 @@
             "id": 568764733,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-14T12:06:57Z",
-            "open_issues": 43,
+            "last_commit": "2026-11-30T03:55:31Z",
+            "open_issues": 45,
             "owner": "nix-community",
             "repo": "lanzaboote",
-            "stars": 1940,
+            "stars": 1942,
             "topics": [
               "efi",
               "measured-boot",
@@ -7954,7 +7954,7 @@
             "open_issues": 65,
             "owner": "Jovian-Experiments",
             "repo": "Jovian-NixOS",
-            "stars": 1049,
+            "stars": 1051,
             "topics": []
           },
           "title": "Jovian-NixOS",
@@ -7971,8 +7971,8 @@
             "id": 579512254,
             "language": "Nix",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T05:38:37Z",
-            "open_issues": 122,
+            "last_commit": "2026-11-30T05:27:01Z",
+            "open_issues": 123,
             "owner": "ibizaman",
             "repo": "selfhostblocks",
             "stars": 522,
@@ -7997,7 +7997,7 @@
             "id": 573074151,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-26T02:28:55Z",
+            "last_commit": "2026-11-30T02:28:57Z",
             "open_issues": 11,
             "owner": "nix-community",
             "repo": "srvos",
@@ -8021,7 +8021,7 @@
             "id": 485231921,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T06:57:08Z",
+            "last_commit": "2026-11-30T07:44:25Z",
             "open_issues": 44,
             "owner": "Infinidoge",
             "repo": "nix-minecraft",
@@ -8068,7 +8068,7 @@
             "id": 814052480,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T09:49:44Z",
+            "last_commit": "2026-11-29T09:56:08Z",
             "open_issues": 70,
             "owner": "nix-community",
             "repo": "nixos-facter",
@@ -8079,6 +8079,30 @@
             ]
           },
           "title": "nixos-facter",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
+          "description": "Streamlined, elegant $HOME management with Nix. MPL-2.0",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "Streamlined, elegant $HOME management with Nix",
+            "homepage": "https://hjem.feel-co.org/",
+            "id": 902988650,
+            "language": "Nix",
+            "license": "MPL-2.0",
+            "last_commit": "2026-11-30T02:51:37Z",
+            "open_issues": 23,
+            "owner": "feel-co",
+            "repo": "hjem",
+            "stars": 719,
+            "topics": [
+              "nix",
+              "nixos"
+            ]
+          },
+          "title": "hjem",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -8201,7 +8225,7 @@
             "id": 660922433,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-27T05:16:01Z",
+            "last_commit": "2026-11-30T05:54:32Z",
             "open_issues": 52,
             "owner": "zhaofengli",
             "repo": "nix-homebrew",
@@ -8213,26 +8237,31 @@
         },
         {
           "children": [],
-          "description": "Streamlined, elegant $HOME management with Nix. MPL-2.0",
+          "description": "The Media Server Nixos Module. ❗️GPL-3.0",
           "node_type": "item",
           "repo_info": {
             "archived": false,
-            "description": "Streamlined, elegant $HOME management with Nix",
-            "homepage": "https://hjem.feel-co.org/",
-            "id": 902988650,
+            "description": "The Media Server NixOS Module",
+            "homepage": "https://nixarr.com/",
+            "id": 761124378,
             "language": "Nix",
-            "license": "MPL-2.0",
-            "last_commit": "2026-11-28T00:54:55Z",
-            "open_issues": 23,
-            "owner": "feel-co",
-            "repo": "hjem",
-            "stars": 719,
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-23T11:05:42Z",
+            "open_issues": 17,
+            "owner": "nix-media-server",
+            "repo": "nixarr",
+            "stars": 448,
             "topics": [
-              "nix",
-              "nixos"
+              "jellyfin",
+              "nixos",
+              "nixos-module",
+              "radarr",
+              "servarr",
+              "sonarr",
+              "vpn"
             ]
           },
-          "title": "hjem",
+          "title": "nixarr",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -8295,7 +8324,7 @@
             "id": 764364156,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-28T11:04:25Z",
+            "last_commit": "2026-11-29T11:04:34Z",
             "open_issues": 56,
             "owner": "lilyinstarlight",
             "repo": "nixos-cosmic",
@@ -8303,58 +8332,6 @@
             "topics": []
           },
           "title": "nixos-cosmic",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
-          "description": "The Media Server Nixos Module. ❗️GPL-3.0",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "The Media Server NixOS Module",
-            "homepage": "https://nixarr.com/",
-            "id": 761124378,
-            "language": "Nix",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-23T11:05:42Z",
-            "open_issues": 17,
-            "owner": "nix-media-server",
-            "repo": "nixarr",
-            "stars": 448,
-            "topics": [
-              "jellyfin",
-              "nixos",
-              "nixos-module",
-              "radarr",
-              "servarr",
-              "sonarr",
-              "vpn"
-            ]
-          },
-          "title": "nixarr",
-          "first_seen": "2026-08-28T13:38:15.161Z"
-        },
-        {
-          "children": [],
-          "description": "Declarative management of non-volatile system state for NixOS. MIT",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "Nix tooling to enable declarative management of non-volatile system state. [maintainer=@WilliButz]",
-            "homepage": "https://nix-community.github.io/preservation/",
-            "id": 797401208,
-            "language": "Nix",
-            "license": "MIT",
-            "last_commit": "2026-10-25T18:38:17Z",
-            "open_issues": 13,
-            "owner": "nix-community",
-            "repo": "preservation",
-            "stars": 384,
-            "topics": [
-              "nixos"
-            ]
-          },
-          "title": "Preservation",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -8385,27 +8362,25 @@
         },
         {
           "children": [],
-          "description": "A series of NixOS modules to be used in conjunction with nixos-facter. MIT",
+          "description": "Declarative management of non-volatile system state for NixOS. MIT",
           "node_type": "item",
           "repo_info": {
-            "archived": true,
-            "description": "A series of NixOS modules to be used in conjunction with https://github.com/nix-community/nixos-facter [maintainer=@brianmcgee,@Mic92]",
-            "homepage": "https://nix-community.github.io/nixos-facter-modules/",
-            "id": 833579788,
+            "archived": false,
+            "description": "Nix tooling to enable declarative management of non-volatile system state. [maintainer=@WilliButz]",
+            "homepage": "https://nix-community.github.io/preservation/",
+            "id": 797401208,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-03-30T04:39:56Z",
-            "open_issues": 18,
+            "last_commit": "2026-10-25T18:38:17Z",
+            "open_issues": 14,
             "owner": "nix-community",
-            "repo": "nixos-facter-modules",
-            "stars": 178,
+            "repo": "preservation",
+            "stars": 385,
             "topics": [
-              "nix",
-              "nix-community-buildbot",
               "nixos"
             ]
           },
-          "title": "nixos-facter-modules",
+          "title": "Preservation",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -8427,6 +8402,31 @@
             "topics": []
           },
           "title": "hyprland-protocols",
+          "first_seen": "2026-08-28T13:38:15.161Z"
+        },
+        {
+          "children": [],
+          "description": "A series of NixOS modules to be used in conjunction with nixos-facter. MIT",
+          "node_type": "item",
+          "repo_info": {
+            "archived": true,
+            "description": "A series of NixOS modules to be used in conjunction with https://github.com/nix-community/nixos-facter [maintainer=@brianmcgee,@Mic92]",
+            "homepage": "https://nix-community.github.io/nixos-facter-modules/",
+            "id": 833579788,
+            "language": "Nix",
+            "license": "MIT",
+            "last_commit": "2026-03-30T04:39:56Z",
+            "open_issues": 18,
+            "owner": "nix-community",
+            "repo": "nixos-facter-modules",
+            "stars": 178,
+            "topics": [
+              "nix",
+              "nix-community-buildbot",
+              "nixos"
+            ]
+          },
+          "title": "nixos-facter-modules",
           "first_seen": "2026-08-28T13:38:15.161Z"
         },
         {
@@ -8515,7 +8515,7 @@
             "id": 712207805,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-22T17:37:12Z",
+            "last_commit": "2026-11-29T18:30:37Z",
             "open_issues": 3,
             "owner": "scottbot95",
             "repo": "nix-steam-servers",
@@ -8626,7 +8626,7 @@
                 "id": 751640736,
                 "language": "Nix",
                 "license": null,
-                "last_commit": "2026-11-26T07:25:34Z",
+                "last_commit": "2026-11-30T06:57:38Z",
                 "open_issues": 0,
                 "owner": "krebs",
                 "repo": "nether",
@@ -8658,7 +8658,7 @@
             "language": "Nix",
             "license": "MIT",
             "last_commit": "2026-11-28T19:39:44Z",
-            "open_issues": 303,
+            "open_issues": 305,
             "owner": "nix-community",
             "repo": "stylix",
             "stars": 2479,
@@ -8685,8 +8685,8 @@
             "id": 619366331,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-27T08:26:38Z",
-            "open_issues": 37,
+            "last_commit": "2026-11-30T03:55:23Z",
+            "open_issues": 39,
             "owner": "catppuccin",
             "repo": "nix",
             "stars": 775,
@@ -8714,7 +8714,7 @@
             "id": 725817713,
             "language": "Nix",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-22T12:22:35Z",
+            "last_commit": "2026-11-29T13:07:17Z",
             "open_issues": 6,
             "owner": "Gerg-L",
             "repo": "spicetify-nix",
@@ -8858,8 +8858,8 @@
             "id": 123327588,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T09:38:47Z",
-            "open_issues": 41,
+            "last_commit": "2026-11-30T10:31:48Z",
+            "open_issues": 43,
             "owner": "nix-community",
             "repo": "NUR",
             "stars": 1999,
@@ -8884,11 +8884,11 @@
             "id": 619996867,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T08:12:43Z",
-            "open_issues": 22,
+            "last_commit": "2026-11-30T10:07:46Z",
+            "open_issues": 8,
             "owner": "chaotic-cx",
             "repo": "nyx",
-            "stars": 806,
+            "stars": 805,
             "topics": [
               "bleeding-edge",
               "nix",
@@ -8909,7 +8909,7 @@
             "id": 163399343,
             "language": "Nix",
             "license": null,
-            "last_commit": "2026-11-29T06:38:00Z",
+            "last_commit": "2026-11-30T06:55:43Z",
             "open_issues": 12,
             "owner": "nix-community",
             "repo": "emacs-overlay",
@@ -8930,7 +8930,7 @@
             "id": 154420124,
             "language": "Nix",
             "license": null,
-            "last_commit": "2026-11-28T20:32:29Z",
+            "last_commit": "2026-11-30T08:58:26Z",
             "open_issues": 56,
             "owner": "nix-community",
             "repo": "nixpkgs-wayland",
@@ -8959,10 +8959,10 @@
             "language": "Nix",
             "license": "NOASSERTION",
             "last_commit": "2026-11-24T22:16:32Z",
-            "open_issues": 75,
+            "open_issues": 76,
             "owner": "numtide",
             "repo": "system-manager",
-            "stars": 1826,
+            "stars": 1827,
             "topics": [
               "nix",
               "nix-modules"
@@ -9061,7 +9061,7 @@
             "id": 737790546,
             "language": "Nix",
             "license": null,
-            "last_commit": "2026-11-29T09:04:09Z",
+            "last_commit": "2026-11-30T06:28:32Z",
             "open_issues": 9,
             "owner": "nix-community",
             "repo": "nixpkgs-xr",
@@ -9091,7 +9091,7 @@
             "id": 437611148,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T04:56:32Z",
+            "last_commit": "2026-11-30T05:33:57Z",
             "open_issues": 3,
             "owner": "bandithedoge",
             "repo": "nixpkgs-firefox-darwin",
@@ -9133,7 +9133,7 @@
             "id": 855116041,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T00:01:02Z",
+            "last_commit": "2026-11-30T00:01:04Z",
             "open_issues": 5,
             "owner": "atahanyorganci",
             "repo": "nix-casks",
@@ -9350,7 +9350,7 @@
             "open_issues": 120,
             "owner": "ryantm",
             "repo": "agenix",
-            "stars": 2547,
+            "stars": 2548,
             "topics": [
               "encryption",
               "nixos"
@@ -9374,7 +9374,7 @@
             "open_issues": 21,
             "owner": "nix-community",
             "repo": "vulnix",
-            "stars": 910,
+            "stars": 911,
             "topics": [
               "cve",
               "nix",
@@ -9402,7 +9402,7 @@
             "open_issues": 11,
             "owner": "tiiuae",
             "repo": "sbomnix",
-            "stars": 359,
+            "stars": 360,
             "topics": [
               "bill-of-materials",
               "cpe",
@@ -9437,11 +9437,11 @@
             "id": 685629450,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T14:09:18Z",
-            "open_issues": 118,
+            "last_commit": "2026-11-30T09:23:15Z",
+            "open_issues": 117,
             "owner": "NixOS",
             "repo": "nix-security-tracker",
-            "stars": 121,
+            "stars": 122,
             "topics": [
               "nixpkgs",
               "security",
@@ -9566,7 +9566,7 @@
             "open_issues": 10,
             "owner": "schizofox",
             "repo": "schizofox",
-            "stars": 294,
+            "stars": 293,
             "topics": [
               "firefox",
               "home-manager",
@@ -9831,7 +9831,7 @@
             "id": 596198210,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-29T01:22:09Z",
+            "last_commit": "2026-11-29T16:04:57Z",
             "open_issues": 123,
             "owner": "NotAShelf",
             "repo": "nvf",
@@ -9860,7 +9860,7 @@
             "id": 325421844,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-28T19:51:31Z",
+            "last_commit": "2026-11-29T19:37:13Z",
             "open_issues": 166,
             "owner": "nix-community",
             "repo": "nixvim",
@@ -9891,7 +9891,7 @@
             "open_issues": 19,
             "owner": "nix-community",
             "repo": "vscode-nix-ide",
-            "stars": 524,
+            "stars": 525,
             "topics": [
               "nix",
               "nixos",
@@ -9934,7 +9934,7 @@
             "id": 289743831,
             "language": "Nix",
             "license": null,
-            "last_commit": "2026-11-29T00:02:32Z",
+            "last_commit": "2026-11-30T00:02:40Z",
             "open_issues": 2,
             "owner": "nix-community",
             "repo": "neovim-nightly-overlay",
@@ -9958,7 +9958,7 @@
             "id": 524427357,
             "language": "Nix",
             "license": "MIT",
-            "last_commit": "2026-11-26T22:58:49Z",
+            "last_commit": "2026-11-29T21:43:13Z",
             "open_issues": 8,
             "owner": "NixNeovim",
             "repo": "NixNeovimPlugins",
@@ -9985,7 +9985,7 @@
             "id": 688503616,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T06:53:33Z",
+            "last_commit": "2026-11-30T07:33:26Z",
             "open_issues": 2,
             "owner": "nix-community",
             "repo": "nix4vscode",
@@ -10125,7 +10125,7 @@
             "id": 503528235,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-25T07:30:40Z",
+            "last_commit": "2026-11-30T09:54:25Z",
             "open_issues": 3,
             "owner": "Athena-OS",
             "repo": "athena",
@@ -10184,7 +10184,7 @@
             "open_issues": 137,
             "owner": "nix-community",
             "repo": "nix-on-droid",
-            "stars": 2221,
+            "stars": 2223,
             "topics": [
               "android",
               "home-manager",
@@ -10210,7 +10210,7 @@
             "open_issues": 21,
             "owner": "nix-community",
             "repo": "nixbsd",
-            "stars": 1091,
+            "stars": 1093,
             "topics": []
           },
           "title": "nixbsd",
@@ -10273,7 +10273,7 @@
             "open_issues": 23,
             "owner": "nix-community",
             "repo": "NixNG",
-            "stars": 510,
+            "stars": 511,
             "topics": []
           },
           "title": "NixNG",
@@ -10403,7 +10403,7 @@
             "open_issues": 30,
             "owner": "nix-community",
             "repo": "awesome-nix",
-            "stars": 5568,
+            "stars": 5566,
             "topics": [
               "awesome",
               "awesome-list",
@@ -10419,7 +10419,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:41:56.265Z",
+    "last_updated": "2026-11-30T10:52:33.478Z",
     "original_repository_info": {
       "archived": false,
       "description": "🏆  A ranked list of the best resources in the Nix community. Updated weekly.",
@@ -10427,11 +10427,11 @@
       "id": 981386382,
       "language": null,
       "license": "CC-BY-SA-4.0",
-      "last_commit": "2026-11-23T05:27:59Z",
+      "last_commit": "2026-11-30T05:55:16Z",
       "open_issues": 0,
       "owner": "tolkonepiu",
       "repo": "best-of-nix",
-      "stars": 99,
+      "stars": 100,
       "topics": [
         "awesome",
         "awesome-list",
@@ -10443,7 +10443,7 @@
         "nixos"
       ]
     },
-    "original_repository_sha": "ef89b08039220b93f91b97f68c4f24e360cc8422",
+    "original_repository_sha": "7cfdf026a275dd4a4b5dc56d3cc0823ef61b47a4",
     "enhanced_repository": "enhansome/enhansome-best-of-nix",
     "enhanced_repository_description": null,
     "title": "Awesome best of nix with stars"

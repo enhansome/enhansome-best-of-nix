@@ -74,17 +74,17 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/NixOS/nix.dev">nix.dev</a></b> (🥇22 ·  ⭐ 4.1K) - Official documentation for getting things done with Nix. <code><a href="http://bit.ly/3mSooSG">CC-BY-SA-4.0</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nix.dev) ⭐ 4,070 | 🐛 164 | 🌐 Astro | 📅 2026-12-01 (👨‍💻 210 · 🔀 350 · 📋 340 - 41% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/NixOS/nix.dev) ⭐ 4,072 | 🐛 164 | 🌐 Astro | 📅 2026-12-01 (👨‍💻 210 · 🔀 350 · 📋 340 - 41% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/ryan4yin/nixos-and-flakes-book">NixOS & Flakes Book</a></b> (🥇21 ·  ⭐ 3.3K) - An unofficial and opinionated NixOS & Flakes book for beginners. <code><a href="http://bit.ly/3mSooSG">CC-BY-SA-4.0</a></code></summary>
 
-* [GitHub](https://github.com/ryan4yin/nixos-and-flakes-book) ⭐ 3,348 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-01 (👨‍💻 91 · 🔀 150 · 📥 2.9K · 📋 58 - 5% open · ⏱️ 01.11.2026)
+* [GitHub](https://github.com/ryan4yin/nixos-and-flakes-book) ⭐ 3,347 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-01 (👨‍💻 91 · 🔀 150 · 📥 2.9K · 📋 58 - 5% open · ⏱️ 01.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/awesome-nix">awesome-nix</a></b> (🥈18 ·  ⭐ 5.6K) - A curated list of the best resources in the Nix community. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/awesome-nix) ⭐ 5,565 | 🐛 31 | 📅 2026-11-24 (👨‍💻 130 · 🔀 200 · 📦 10 · 📋 40 - 17% open · ⏱️ 23.07.2026)
+* [GitHub](https://github.com/nix-community/awesome-nix) ⭐ 5,566 | 🐛 31 | 📅 2026-11-24 (👨‍💻 130 · 🔀 200 · 📦 10 · 📋 40 - 17% open · ⏱️ 23.07.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/the-nix-way/dev-templates">dev-templates</a></b> (🥈17 ·  ⭐ 2.4K) - Dev environments for numerous languages based on Nix flakes. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
@@ -142,12 +142,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/ryan4yin/nix-config">ryan4yin/nix-config</a></b> (🥇21 ·  ⭐ 2.1K) - Nix config for both desktops(NixOS+macOS) and homelab servers(NixOS). <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/ryan4yin/nix-config) ⭐ 2,128 | 🐛 0 | 🌐 Nix | 📅 2026-11-27 (👨‍💻 15 · 🔀 99 · ⏱️ 27.11.2026)
+* [GitHub](https://github.com/ryan4yin/nix-config) ⭐ 2,129 | 🐛 0 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 15 · 🔀 99 · ⏱️ 27.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/dustinlyons/nixos-config">dustinlyons/nixos-config</a></b> (🥈19 ·  ⭐ 3.7K) - General purpose Nix configuration for macOS / NixOS (with starter templates). <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-* [GitHub](https://github.com/dustinlyons/nixos-config) ⭐ 3,656 | 🐛 29 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 21 · 🔀 200 · 📋 110 - 24% open · ⏱️ 25.11.2026)
+* [GitHub](https://github.com/dustinlyons/nixos-config) ⭐ 3,655 | 🐛 29 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 21 · 🔀 200 · 📋 110 - 24% open · ⏱️ 25.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/hlissner/dotfiles">hlissner/dotfiles</a></b> (🥈19 ·  ⭐ 2K) - A comprehensive NixOS configuration example with detailed module structure. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -157,12 +157,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/mitchellh/nixos-config">mitchellh/nixos-config</a></b> (🥈17 ·  ⭐ 3.1K) - NixOS system configurations for a development environment, primarily running in a VM on macOS with VMware Fusion. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/mitchellh/nixos-config) ⭐ 3,136 | 🐛 14 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 8 · 🔀 240 · 📋 29 - 27% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/mitchellh/nixos-config) ⭐ 3,137 | 🐛 14 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 8 · 🔀 240 · 📋 29 - 27% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/kclejeune/system">kclejeune/system</a></b> (🥉16 ·  ⭐ 540) - Declarative system configurations using nixOS, nix-darwin, and home-manager. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/kclejeune/system) ⭐ 538 | 🐛 2 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 9 · 🔀 40 · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/kclejeune/system) ⭐ 538 | 🐛 2 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 9 · 🔀 40 · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/donovanglover/nix-config">donovanglover/nix-config</a></b> (🥉14 ·  ⭐ 400) - NixOS configuration with Nix Flakes, Home Manager, Stylix, and Hyprland. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -172,12 +172,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/Misterio77/nix-starter-configs">Misterio77/nix-starter-configs</a></b> (🥉13 ·  ⭐ 3.9K · 💤) - A few simple Nix Flake templates for getting started with NixOS + home-manager. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code></summary>
 
-* [GitHub](https://github.com/Misterio77/nix-starter-configs) ⭐ 3,863 | 🐛 16 | 🌐 Nix | 📅 2026-04-24 (👨‍💻 15 · 🔀 170 · 📋 73 - 21% open · ⏱️ 24.04.2026)
+* [GitHub](https://github.com/Misterio77/nix-starter-configs) ⭐ 3,864 | 🐛 16 | 🌐 Nix | 📅 2026-04-24 (👨‍💻 15 · 🔀 170 · 📋 73 - 21% open · ⏱️ 24.04.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NobbZ/nixos-config">NobbZ/nixos-config</a></b> (🥉13 ·  ⭐ 270) - An example of NixOS system configuration with home-manager integration. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/NobbZ/nixos-config) ⭐ 271 | 🐛 7 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 9 · 🔀 6 · 📋 15 - 33% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/NobbZ/nixos-config) ⭐ 271 | 🐛 6 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 9 · 🔀 6 · 📋 15 - 33% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/juspay/nixos-unified-template">juspay/nixos-unified-template</a></b> (🥉12 ·  ⭐ 400) - A ready-made Nix configuration to manage either your Home environment or whole NixOS systems. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
@@ -200,17 +200,17 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/NixOS/nixpkgs">nixpkgs</a></b> (🥇33 ·  ⭐ 27K) - Nix Packages collection & NixOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nixpkgs) ⭐ 27,019 | 🐛 23,306 | 🌐 Nix | 📅 2026-12-01 (🔀 21K · 📋 61K - 16% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/NixOS/nixpkgs) ⭐ 27,036 | 🐛 23,434 | 🌐 Nix | 📅 2026-12-02 (🔀 21K · 📋 61K - 16% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nixos-search">NixOS Search</a></b> (🥇19 ·  ⭐ 600) - Search NixOS packages and options. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nixos-search) ⭐ 605 | 🐛 200 | 🌐 Elm | 📅 2026-12-01 (👨‍💻 150 · 🔀 200 · 📋 600 - 29% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/NixOS/nixos-search) ⭐ 605 | 🐛 200 | 🌐 Elm | 📅 2026-12-02 (👨‍💻 150 · 🔀 200 · 📋 600 - 29% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/noogle">noogle</a></b> (🥈17 ·  ⭐ 600) - Nix function exploring. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/noogle) ⭐ 604 | 🐛 22 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 28 · 🔀 28 · 📋 76 - 25% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/nix-community/noogle) ⭐ 605 | 🐛 22 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 28 · 🔀 28 · 📋 76 - 25% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NuschtOS/search">NüschtOS Search</a></b> (🥈15 ·  ⭐ 170) - Simple and fast static-page NixOS option search. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -225,7 +225,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/ekstranix/home-manager-option-search">Home Manager Option Search</a></b> (🥉12 ·  ⭐ 400) - Search through all 2000+ Home Manager options and read how to use them. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/ekstranix/home-manager-option-search) ⭐ 403 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-30 (👨‍💻 18 · 🔀 19 · 📋 41 - 41% open · ⏱️ 17.11.2026)
+* [GitHub](https://github.com/ekstranix/home-manager-option-search) ⭐ 404 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-01 (👨‍💻 18 · 🔀 19 · 📋 41 - 41% open · ⏱️ 17.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/lazamar/nix-package-versions">Nix Package Versions</a></b> (🥉11 ·  ⭐ 440) - Find all versions of a package that were available in a channel and the revision you can download it from. <code>❗Unlicensed</code></summary>
@@ -268,12 +268,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixos-apple-silicon">nixos-apple-silicon</a></b> (🥇23 ·  ⭐ 1.7K) - Resources to install NixOS bare metal on Apple Silicon Macs. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nixos-apple-silicon) ⭐ 1,735 | 🐛 3 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 61 · 🔀 170 · 📥 6.4K · 📋 270 - 0% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/nix-community/nixos-apple-silicon) ⭐ 1,736 | 🐛 3 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 61 · 🔀 170 · 📥 6.4K · 📋 270 - 0% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixos-anywhere">nixos-anywhere</a></b> (🥈20 ·  ⭐ 3.6K) - Install NixOS everywhere via SSH. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nixos-anywhere) ⭐ 3,628 | 🐛 109 | 🌐 Shell | 📅 2026-11-25 (👨‍💻 83 · 🔀 210 · 📋 220 - 35% open · ⏱️ 25.11.2026)
+* [GitHub](https://github.com/nix-community/nixos-anywhere) ⭐ 3,631 | 🐛 107 | 🌐 Shell | 📅 2026-12-02 (👨‍💻 83 · 🔀 210 · 📋 220 - 35% open · ⏱️ 25.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixos-images">nixos-images</a></b> (🥈20 ·  ⭐ 420) - Automatically build (netboot) images for NixOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -283,7 +283,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/DavHau/nix-portable">nix-portable</a></b> (🥈18 ·  ⭐ 1.4K · 💤) - Nix - Static, Permissionless, Installation-free, Pre-configured. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/DavHau/nix-portable) ⭐ 1,442 | 🐛 72 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 13 · 🔀 68 · 📥 140K · 📋 83 - 72% open · ⏱️ 05.02.2026)
+* [GitHub](https://github.com/DavHau/nix-portable) ⭐ 1,444 | 🐛 72 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 13 · 🔀 68 · 📥 140K · 📋 83 - 72% open · ⏱️ 05.02.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixos-generators">nixos-generators</a></b> (🥈16 ·  ⭐ 2.4K · 💤) - Take a NixOS config and build multiple different images types including VirtualBox VMs, Azure images, and installation.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -293,12 +293,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/astro/nix-openwrt-imagebuilder">nix-openwrt-imagebuilder</a></b> (🥈16 ·  ⭐ 280) - Build OpenWRT images in Nix derivations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/astro/nix-openwrt-imagebuilder) ⭐ 278 | 🐛 7 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 17 · 🔀 32 · 📋 33 - 18% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/astro/nix-openwrt-imagebuilder) ⭐ 278 | 🐛 7 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 17 · 🔀 32 · 📋 33 - 18% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/elitak/nixos-infect">nixos-infect</a></b> (🥉14 ·  ⭐ 2K · 💤) - Replace a running non-NixOS Linux host with NixOS. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/elitak/nixos-infect) ⭐ 1,955 | 🐛 75 | 🌐 Shell | 📅 2026-03-22 (👨‍💻 110 · 🔀 300 · 📋 94 - 58% open · ⏱️ 22.03.2026)
+* [GitHub](https://github.com/elitak/nixos-infect) ⭐ 1,956 | 🐛 75 | 🌐 Shell | 📅 2026-03-22 (👨‍💻 110 · 🔀 300 · 📋 94 - 58% open · ⏱️ 22.03.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Robertof/nixos-docker-sd-image-builder">nixos-docker-sd-image-builder</a></b> (🥉11 ·  ⭐ 230 · 💤) - Build custom SD images of NixOS for your Raspberry Pi (or any other supported AArch64 device) in 5-20 minutes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -334,7 +334,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/DeterminateSystems/update-flake-lock">update-flake-lock</a></b> (🥈23 ·  ⭐ 420) - This is a GitHub Action that updates the flake.lock file for your Nix flake whenever it is run. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/DeterminateSystems/update-flake-lock) ⭐ 421 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-29 (👨‍💻 30 · 🔀 44 · 📦 4K · 📋 63 - 49% open · ⏱️ 04.11.2026)
+* [GitHub](https://github.com/DeterminateSystems/update-flake-lock) ⭐ 423 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-29 (👨‍💻 30 · 🔀 44 · 📦 4K · 📋 63 - 49% open · ⏱️ 04.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/DeterminateSystems/magic-nix-cache-action">magic-nix-cache-action</a></b> (🥈21 ·  ⭐ 570) - Save 30-50%+ of CI time without any effort or cost. Use Magic Nix Cache, a totally free and zero-configuration binary.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -344,12 +344,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/DeterminateSystems/nix-installer-action">nix-installer-action</a></b> (🥈21 ·  ⭐ 250) - The fast, friendly, and reliable GitHub Action to install Nix with Flakes. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code></summary>
 
-* [GitHub](https://github.com/DeterminateSystems/nix-installer-action) ⭐ 252 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-17 (👨‍💻 17 · 🔀 28 · 📦 11K · 📋 47 - 40% open · ⏱️ 17.11.2026)
+* [GitHub](https://github.com/DeterminateSystems/nix-installer-action) ⭐ 252 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-02 (👨‍💻 17 · 🔀 28 · 📦 11K · 📋 47 - 40% open · ⏱️ 17.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/wimpysworld/nothing-but-nix">nothing-but-nix</a></b> (🥉17 ·  ⭐ 260) - Create a 130GB Nix store in GitHub runners by ruthlessly purging unnecessary software and configuring BTRFS RAID-0 for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/wimpysworld/nothing-but-nix) ⭐ 259 | 🐛 3 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 9 · 🔀 13 · 📦 350 · 📋 20 - 10% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/wimpysworld/nothing-but-nix) ⭐ 259 | 🐛 5 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 9 · 🔀 13 · 📦 350 · 📋 20 - 10% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/DeterminateSystems/flake-checker-action">flake-checker-action</a></b> (🥉17 ·  ⭐ 89) - A GitHub Action that performs health checks for your Nix flake.lock files. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -372,22 +372,22 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/serokell/deploy-rs">deploy-rs</a></b> (🥇21 ·  ⭐ 2.5K) - A simple multi-profile Nix-flake deploy tool. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/serokell/deploy-rs) ⭐ 2,472 | 🐛 137 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 53 · 🔀 170 · 📦 57 · 📋 230 - 41% open · ⏱️ 19.10.2026)
+* [GitHub](https://github.com/serokell/deploy-rs) ⭐ 2,474 | 🐛 137 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 53 · 🔀 170 · 📦 57 · 📋 230 - 41% open · ⏱️ 19.10.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/colmena">Colmena</a></b> (🥇20 ·  ⭐ 2.5K) - A simple, stateless NixOS deployment tool modeled after NixOps and morph. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/colmena) ⭐ 2,470 | 🐛 131 | 🌐 Rust | 📅 2026-11-28 (👨‍💻 42 · 🔀 120 · 📋 230 - 50% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/nix-community/colmena) ⭐ 2,472 | 🐛 131 | 🌐 Rust | 📅 2026-11-28 (👨‍💻 42 · 🔀 120 · 📋 230 - 50% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nlewo/comin">comin</a></b> (🥇20 ·  ⭐ 1.2K) - A deployment tool to continuously pull from Git repositories. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nlewo/comin) ⭐ 1,232 | 🐛 64 | 🌐 Go | 📅 2026-11-30 (👨‍💻 37 · 🔀 77 · 📦 1 · 📋 91 - 41% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/nlewo/comin) ⭐ 1,234 | 🐛 63 | 🌐 Go | 📅 2026-11-30 (👨‍💻 37 · 🔀 77 · 📦 1 · 📋 91 - 41% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nixops">NixOps</a></b> (🥈18 ·  ⭐ 2.2K · 💤) - The official Nix deployment tool, compatible with AWS, Hetzner, and more. <code><a href="http://bit.ly/37RvQcA">❗️LGPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nixops) ⭐ 2,220 | 🐛 329 | 🌐 Python | 📅 2025-12-28 (👨‍💻 160 · 🔀 350 · 📋 850 - 36% open · ⏱️ 28.12.2025)
+* [GitHub](https://github.com/NixOS/nixops) ⭐ 2,220 | 🐛 330 | 🌐 Python | 📅 2026-12-02 (👨‍💻 160 · 🔀 350 · 📋 850 - 36% open · ⏱️ 28.12.2025)
 
 </details>
 <details><summary><b><a href="https://github.com/tazjin/nixery">Nixery</a></b> (🥈17 ·  ⭐ 2K) - A Docker-compatible container registry which builds images ad-hoc via Nix. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
@@ -417,7 +417,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nixops4/nixops4">NixOps4</a></b> (🥉13 ·  ⭐ 960) - Deploy with Nix and manage resources declaratively. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code></summary>
 
-* [GitHub](https://github.com/nixops4/nixops4) ⭐ 959 | 🐛 26 | 🌐 Rust | 📅 2026-11-02 (👨‍💻 8 · 🔀 22 · 📋 31 - 61% open · ⏱️ 02.11.2026)
+* [GitHub](https://github.com/nixops4/nixops4) ⭐ 959 | 🐛 26 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 8 · 🔀 22 · 📋 31 - 61% open · ⏱️ 02.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/krebs/krops">krops</a></b> (🥉12 ·  ⭐ 160) - A tool for deploying NixOS systems from Nix expressions. <code><a href="https://tldrlegal.com/search?q=WTFPL">❗️WTFPL</a></code></summary>
@@ -439,7 +439,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 * <b>[terraform-nixos](https://github.com/nix-community/terraform-nixos) ⭐ 422 | 🐛 33 | 🌐 HCL | 📅 2024-08-04</b> (🥉11 ·  ⭐ 420 · 💀) - A set of Terraform modules designed to deploy NixOS. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 * <b>[bento](https://github.com/rapenne-s/bento) ⭐ 330 | 🐛 3 | 🌐 Shell | 📅 2024-12-29</b> (🥉9 ·  ⭐ 330 · 💀) - A KISS deployment tool to keep your NixOS fleet (servers & workstations) up to date. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-* <b>[Nixinate](https://github.com/MatthewCroughan/nixinate) ⭐ 289 | 🐛 21 | 🌐 Nix | 📅 2025-03-23</b> (🥉10 ·  ⭐ 290 · 💀) - A Nix flake library to provide app outputs for managing existing NixOS hosts over SSH. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+* <b>[Nixinate](https://github.com/MatthewCroughan/nixinate) ⭐ 288 | 🐛 21 | 🌐 Nix | 📅 2025-03-23</b> (🥉10 ·  ⭐ 290 · 💀) - A Nix flake library to provide app outputs for managing existing NixOS hosts over SSH. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 * <b>[nixcloud-webservices](https://github.com/nixcloud/nixcloud-webservices) ⭐ 190 | 🐛 18 | 🌐 Nix | 📅 2024-10-18</b> (🥉10 ·  ⭐ 190 · 💀) - This nixpkgs extension, called nixcloud-webservices, focuses on ease of deployment of web-related technologies. <code>❗Unlicensed</code>
 * <b>[pushnix](https://github.com/arnarg/pushnix) ⚠️ Archived</b> (🥉1 ·  ⭐ 34 · 💀) - Simple cli utility that pushes NixOS configuration and triggers a rebuild using ssh. <code>❗Unlicensed</code>
 * <b>[clonix](https://github.com/tulilirockz/clonix) ⭐ 32 | 🐛 1 | 🌐 Nix | 📅 2024-01-13</b> (🥉3 ·  ⭐ 32 · 💀) - Declaratively manage rsync deployments in NixOS/Home-manager. <code>❗Unlicensed</code>
@@ -456,7 +456,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/microvm-nix/microvm.nix">microvm</a></b> (🥇20 ·  ⭐ 3.1K) - NixOS-based MicroVMs. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/microvm-nix/microvm.nix) ⭐ 3,126 | 🐛 48 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 130 · 🔀 240 · 📋 260 - 15% open · ⏱️ 21.11.2026)
+* [GitHub](https://github.com/microvm-nix/microvm.nix) ⭐ 3,131 | 🐛 48 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 130 · 🔀 240 · 📋 260 - 15% open · ⏱️ 21.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Mic92/nixos-shell">nixos-shell</a></b> (🥈18 ·  ⭐ 930 · 📈) - Simple headless VM configuration using Nix (similar to Vagrant). <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -466,12 +466,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/SaumonNet/proxmox-nixos">proxmox-nixos</a></b> (🥈16 ·  ⭐ 1.4K) - The Proxmox Hypervisor, on NixOS. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/SaumonNet/proxmox-nixos) ⭐ 1,435 | 🐛 35 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 24 · 🔀 75 · 📋 87 - 29% open · ⏱️ 26.11.2026)
+* [GitHub](https://github.com/SaumonNet/proxmox-nixos) ⭐ 1,436 | 🐛 35 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 24 · 🔀 75 · 📋 87 - 29% open · ⏱️ 26.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/pdtpartners/nix-snapshotter">nix-snapshotter</a></b> (🥉15 ·  ⭐ 870 · 💤) - Brings native understanding of Nix packages to containerd. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/pdtpartners/nix-snapshotter) ⭐ 871 | 🐛 34 | 🌐 Go | 📅 2026-02-24 (👨‍💻 12 · 🔀 35 · 📦 31 · 📋 79 - 30% open · ⏱️ 24.02.2026)
+* [GitHub](https://github.com/pdtpartners/nix-snapshotter) ⭐ 872 | 🐛 34 | 🌐 Go | 📅 2026-02-24 (👨‍💻 12 · 🔀 35 · 📦 31 · 📋 79 - 30% open · ⏱️ 24.02.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/AshleyYakeley/NixVirt">NixVirt</a></b> (🥉13 ·  ⭐ 410) - LibVirt domain management for Nix. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -500,7 +500,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/NixOS/patchelf">patchelf</a></b> (🥇26 ·  ⭐ 4.3K) - A small utility to modify the dynamic linker and RPATH of ELF executables. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/patchelf) ⭐ 4,279 | 🐛 155 | 🌐 C | 📅 2026-11-30 (👨‍💻 110 · 🔀 530 · 📥 15M · 📋 300 - 39% open · ⏱️ 30.10.2026)
+* [GitHub](https://github.com/NixOS/patchelf) ⭐ 4,279 | 🐛 156 | 🌐 C | 📅 2026-11-30 (👨‍💻 110 · 🔀 530 · 📥 15M · 📋 300 - 39% open · ⏱️ 30.10.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/kamadorueda/alejandra">alejandra</a></b> (🥇25 ·  ⭐ 1.4K) - An opinionated Nix code formatter optimized for speed and consistency. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code></summary>
@@ -510,27 +510,27 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nixfmt">nixfmt</a></b> (🥇24 ·  ⭐ 1.6K) - A formatter for Nix code, intended to easily apply a uniform style. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nixfmt) ⭐ 1,645 | 🐛 24 | 🌐 Haskell | 📅 2026-12-01 (👨‍💻 50 · 🔀 77 · 📥 47K · 📋 210 - 8% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/NixOS/nixfmt) ⭐ 1,647 | 🐛 21 | 🌐 Haskell | 📅 2026-12-02 (👨‍💻 50 · 🔀 77 · 📥 47K · 📋 210 - 8% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/numtide/treefmt">treefmt</a></b> (🥇24 ·  ⭐ 1.1K · 📉) - One CLI to format the code tree, using formatters such as alejandra, prettier, etc. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/numtide/treefmt) ⭐ 1,103 | 🐛 71 | 🌐 Go | 📅 2026-11-25 (👨‍💻 28 · 🔀 60 · 📥 260K · 📦 8 · 📋 230 - 24% open · ⏱️ 25.11.2026)
+* [GitHub](https://github.com/numtide/treefmt) ⭐ 1,103 | 🐛 67 | 🌐 Go | 📅 2026-12-02 (👨‍💻 28 · 🔀 60 · 📥 260K · 📦 8 · 📋 230 - 24% open · ⏱️ 25.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nh">nh</a></b> (🥇23 ·  ⭐ 3.4K) - Better output for `nix`, `nixos-rebuild`, `home-manager` and nix-darwin CLI leveraging `dix` and `nix-output-monitor`. <code><a href="https://tldrlegal.com/search?q=EUPL-1.2">❗️EUPL-1.2</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nh) ⭐ 3,419 | 🐛 87 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 62 · 🔀 140 · 📥 1.4K · 📋 400 - 16% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/nix-community/nh) ⭐ 3,422 | 🐛 87 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 62 · 🔀 140 · 📥 1.4K · 📋 400 - 16% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nixpkgs-vet">nixpkgs-vet</a></b> (🥇22 ·  ⭐ 85) - Tool to vet (check) Nixpkgs, including its pkgs/by-name directory. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nixpkgs-vet) ⭐ 85 | 🐛 54 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 21 · 🔀 29 · 📥 1.2M · 📋 67 - 56% open · ⏱️ 25.11.2026)
+* [GitHub](https://github.com/NixOS/nixpkgs-vet) ⭐ 86 | 🐛 54 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 21 · 🔀 29 · 📥 1.2M · 📋 67 - 56% open · ⏱️ 25.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/comma">comma</a></b> (🥇21 ·  ⭐ 1.8K) - Quickly run any binary; wraps together `nix run` and `nix-index`. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/comma) ⭐ 1,831 | 🐛 6 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 32 · 🔀 61 · 📋 53 - 5% open · ⏱️ 16.11.2026)
+* [GitHub](https://github.com/nix-community/comma) ⭐ 1,832 | 🐛 6 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 32 · 🔀 61 · 📋 53 - 5% open · ⏱️ 16.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nix-index-database">nix-index-database</a></b> (🥇21 ·  ⭐ 630) - Weekly updated nix-index database. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -540,32 +540,32 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nix-init">nix-init</a></b> (🥈20 ·  ⭐ 1.5K · 📈) - Generate Nix packages from URLs with hash prefetching, dependency inference, license detection, and more. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nix-init) ⭐ 1,503 | 🐛 30 | 🌐 Rust | 📅 2026-11-30 (👨‍💻 20 · 🔀 46 · 📋 71 - 33% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/nix-community/nix-init) ⭐ 1,503 | 🐛 31 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 20 · 🔀 46 · 📋 71 - 33% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/lix-project/lix">lix</a></b> (🥈19 ·  ⭐ 660) - A modern, delicious implementation of the Nix package manager, focused on correctness, usability, and growth. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code></summary>
 
-* [GitHub](https://github.com/lix-project/lix) ⭐ 661 | 🐛 1 | 🌐 C++ | 📅 2026-12-01 (👨‍💻 710 · 🔀 23 · 📦 4 · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/lix-project/lix) ⭐ 664 | 🐛 1 | 🌐 C++ | 📅 2026-12-01 (👨‍💻 710 · 🔀 23 · 📦 4 · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nix-index">nix-index</a></b> (🥈18 ·  ⭐ 1.4K) - Quickly locate Nix packages with specific files. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/NixOS/nix-index) ⭐ 1,379 | 🐛 98 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 42 · 🔀 78 · 📦 29 · 📋 130 - 56% open · ⏱️ 12.11.2026)
+* [GitHub](https://github.com/NixOS/nix-index) ⭐ 1,380 | 🐛 98 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 42 · 🔀 78 · 📦 29 · 📋 130 - 56% open · ⏱️ 12.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nurl">nurl</a></b> (🥈18 ·  ⭐ 810) - Generate Nix fetcher calls from repository URLs. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nurl) ⭐ 808 | 🐛 20 | 🌐 Rust | 📅 2026-11-26 (👨‍💻 4 · 🔀 12 · 📥 2.2K · 📦 17 · 📋 27 - 55% open · ⏱️ 05.11.2026)
+* [GitHub](https://github.com/nix-community/nurl) ⭐ 808 | 🐛 21 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 4 · 🔀 12 · 📥 2.2K · 📦 17 · 📋 27 - 55% open · ⏱️ 05.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/manic-systems/dix">dix</a></b> (🥈18 ·  ⭐ 380) - A blazingly fast tool to diff Nix related things. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/manic-systems/dix) ⭐ 385 | 🐛 4 | 🌐 Rust | 📅 2026-11-30 (👨‍💻 10 · 🔀 12 · 📦 23 · 📋 31 - 9% open · ⏱️ 23.11.2026)
+* [GitHub](https://github.com/manic-systems/dix) ⭐ 386 | 🐛 4 | 🌐 Rust | 📅 2026-11-30 (👨‍💻 10 · 🔀 12 · 📦 23 · 📋 31 - 9% open · ⏱️ 23.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nix-eval-jobs">nix-eval-jobs</a></b> (🥈17 ·  ⭐ 280) - Parallel nix evaluator with a streamable json output. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nix-eval-jobs) ⭐ 281 | 🐛 16 | 🌐 C++ | 📅 2026-09-17 (👨‍💻 34 · 🔀 53 · 📋 56 - 23% open · ⏱️ 17.09.2026)
+* [GitHub](https://github.com/NixOS/nix-eval-jobs) ⭐ 281 | 🐛 17 | 🌐 C++ | 📅 2026-09-17 (👨‍💻 34 · 🔀 53 · 📋 56 - 23% open · ⏱️ 17.09.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/maralorn/nix-output-monitor">nix-output-monitor</a></b> (🥈15 ·  ⭐ 1.7K) - A tool to produce useful graphs and statistics when building derivations. <code>❗Unlicensed</code></summary>
@@ -575,7 +575,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/DeterminateSystems/flake-checker">flake-checker</a></b> (🥈15 ·  ⭐ 370) - Health checks for your Nix flakes. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/DeterminateSystems/flake-checker) ⭐ 372 | 🐛 13 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 13 · 🔀 10 · 📥 3.4K · 📦 2 · 📋 15 - 20% open · ⏱️ 09.11.2026)
+* [GitHub](https://github.com/DeterminateSystems/flake-checker) ⭐ 374 | 🐛 11 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 13 · 🔀 10 · 📥 3.4K · 📦 2 · 📋 15 - 20% open · ⏱️ 09.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/linyinfeng/angrr">angrr</a></b> (🥈15 ·  ⭐ 150) - Auto Nix GC Roots Retention. This tool simply deletes auto GC roots based on the modified time of their symbolic link.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -595,7 +595,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixos-cli">nixos-cli</a></b> (🥈13 ·  ⭐ 400) - A unified NixOS tooling replacement for nixos-* utilities. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nixos-cli) ⭐ 398 | 🐛 11 | 🌐 Go | 📅 2026-11-01 (👨‍💻 14 · 🔀 20 · 📋 57 - 10% open · ⏱️ 02.08.2026)
+* [GitHub](https://github.com/nix-community/nixos-cli) ⭐ 398 | 🐛 12 | 🌐 Go | 📅 2026-11-01 (👨‍💻 14 · 🔀 20 · 📋 57 - 10% open · ⏱️ 02.08.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nikstur/lon">lon</a></b> (🥈13 ·  ⭐ 100) - Lock & update Nix dependencies. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -625,7 +625,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/hydra-check">hydra-check</a></b> (🥈12 ·  ⭐ 190) - Check hydra for the build status of a package. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/hydra-check) ⭐ 190 | 🐛 6 | 🌐 Rust | 📅 2026-11-23 (👨‍💻 11 · 🔀 11 · 📋 18 - 11% open · ⏱️ 21.07.2026)
+* [GitHub](https://github.com/nix-community/hydra-check) ⭐ 191 | 🐛 7 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 11 · 🔀 11 · 📋 18 - 11% open · ⏱️ 21.07.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/patsh">patsh</a></b> (🥈12 ·  ⭐ 58) - A command-line tool for patching shell scripts inspired by resholve. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
@@ -685,7 +685,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/soupglasses/nix-system-graphics">nix-system-graphics</a></b> (🥉9 ·  ⭐ 190 · 💤) - Run graphics accelerated programs built with Nix on any Linux distribution. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/soupglasses/nix-system-graphics) ⭐ 191 | 🐛 7 | 🌐 Nix | 📅 2025-11-16 (👨‍💻 4 · 🔀 5 · 📋 14 - 50% open · ⏱️ 16.11.2025)
+* [GitHub](https://github.com/soupglasses/nix-system-graphics) ⭐ 192 | 🐛 7 | 🌐 Nix | 📅 2025-11-16 (👨‍💻 4 · 🔀 5 · 📋 14 - 50% open · ⏱️ 16.11.2025)
 
 </details>
 <details><summary><b><a href="https://github.com/dnr/styx">styx (dnr)</a></b> (🥉8 ·  ⭐ 220) - Alternate nix substitution. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code></summary>
@@ -705,7 +705,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/figsoda/utf8">utf8</a></b> (🥉7 ·  ⭐ 61) - UTF-8 support for Nix. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-* [GitHub](https://github.com/figsoda/utf8) ⭐ 61 | 🐛 0 | 🌐 Nix | 📅 2026-11-03 (👨‍💻 2 · ⏱️ 03.11.2026)
+* [GitHub](https://github.com/figsoda/utf8) ⭐ 61 | 🐛 1 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 2 · ⏱️ 03.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Mic92/fast-flake-update">fast-flake-update</a></b> (🥉6 ·  ⭐ 41) - Update flake.lock with the latest commit of a local checkout. <code>❗Unlicensed</code></summary>
@@ -734,12 +734,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 * <b>[nixpkgs-fmt](https://github.com/nix-community/nixpkgs-fmt) ⚠️ Archived</b> (🥈16 ·  ⭐ 550 · 💀) - Nix code formatter for nixpkgs. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 * <b>[manix](https://github.com/mlvzk/manix) ⭐ 427 | 🐛 13 | 🌐 Rust | 📅 2024-01-28</b> (🥉10 ·  ⭐ 430 · 💀) - Find configuration options and function documentation for Nixpkgs, NixOS, and Home Manager. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
 * <b>[nix-inspect](https://github.com/bluskript/nix-inspect) ⭐ 414 | 🐛 11 | 🌐 Rust | 📅 2024-12-05</b> (🥉8 ·  ⭐ 410 · 💀) - Interactive tui for inspecting nix configs. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-* <b>[madness](https://github.com/antithesishq/madness) ⭐ 322 | 🐛 5 | 🌐 Nix | 📅 2026-11-30</b> (🥉7 ·  ⭐ 320 · 💀) - Madness enables you to easily run the same binary on NixOS and non-NixOS systems. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+* <b>[madness](https://github.com/antithesishq/madness) ⭐ 323 | 🐛 5 | 🌐 Nix | 📅 2026-11-30</b> (🥉7 ·  ⭐ 320 · 💀) - Madness enables you to easily run the same binary on NixOS and non-NixOS systems. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
 * <b>[dwarffs](https://github.com/edolstra/dwarffs) ⭐ 221 | 🐛 7 | 🌐 C++ | 📅 2025-09-19</b> (🥉9 ·  ⭐ 220 · 💀) - A FUSE filesystem that allows tools like gdb to look up debug info files via HTTP. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code>
 * <b>[nix-visualize](https://github.com/craigmbooth/nix-visualize) ⭐ 211 | 🐛 2 | 🌐 Python | 📅 2024-01-17</b> (🥉9 ·  ⭐ 210 · 💀) - Uses the Nix package manager to visualize the dependencies of a given package. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 * <b>[drv-parts](https://github.com/DavHau/drv-parts) ⭐ 163 | 🐛 11 | 🌐 Nix | 📅 2023-08-01</b> (🥉8 ·  ⭐ 160 · 💀) - Composable derivations for Nix with a focus on simplicity. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 * <b>[nix-prefetch](https://github.com/msteen/nix-prefetch) ⭐ 152 | 🐛 23 | 🌐 Shell | 📅 2023-03-06</b> (🥉9 ·  ⭐ 150 · 💀) - A universal tool for updating source checksums. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-* <b>[nix-weather](https://github.com/cafkafk/nix-weather) ⭐ 110 | 🐛 1 | 🌐 Rust | 📅 2025-05-30</b> (🥉9 ·  ⭐ 110 · 💀) - Check Cache Availablility of NixOS Configurations. <code><a href="https://tldrlegal.com/search?q=EUPL-1.2">❗️EUPL-1.2</a></code>
+* <b>[nix-weather](https://github.com/cafkafk/nix-weather) ⭐ 112 | 🐛 1 | 🌐 Rust | 📅 2025-05-30</b> (🥉9 ·  ⭐ 110 · 💀) - Check Cache Availablility of NixOS Configurations. <code><a href="https://tldrlegal.com/search?q=EUPL-1.2">❗️EUPL-1.2</a></code>
 * <b>[r13y.com](https://github.com/grahamc/r13y.com) ⭐ 101 | 🐛 13 | 🌐 Rust | 📅 2026-04-22</b> (🥉8 ·  ⭐ 100 · 💀) - NixOS Reproducibility Checker. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 * <b>[eris](https://github.com/thoughtpolice/eris) ⭐ 93 | 🐛 7 | 🌐 Perl | 📅 2022-02-09</b> (🥉6 ·  ⭐ 93 · 💀) - Serve your /nix/store directory over the internet. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code>
 * <b>[nix-forecast](https://github.com/getchoo/nix-forecast) ⭐ 72 | 🐛 8 | 🌐 Rust | 📅 2026-11-28</b> (🥉9 ·  ⭐ 72 · 💀) - Check the forecast for todays Nix builds. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
@@ -765,17 +765,17 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/numtide/llm-agents.nix">llm-agents.nix</a></b> (🥇27 ·  ⭐ 2.3K) - Nix packages for AI coding agents and development tools. Automatically updated daily. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/numtide/llm-agents.nix) ⭐ 2,350 | 🐛 47 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 250 · 🔀 340 · 📥 9.6K · 📋 310 - 7% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/numtide/llm-agents.nix) ⭐ 2,358 | 🐛 49 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 250 · 🔀 340 · 📥 9.6K · 📋 310 - 7% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/utensils/mcp-nixos">MCP-NixOS</a></b> (🥈17 ·  ⭐ 890) - An MCP server that provides AI assistants with accurate information about NixOS packages, options, Home Manager, and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/utensils/mcp-nixos) ⭐ 893 | 🐛 2 | 🌐 Python | 📅 2026-11-16 (👨‍💻 17 · 🔀 50 · 📋 56 - 1% open · ⏱️ 16.11.2026)
+* [GitHub](https://github.com/utensils/mcp-nixos) ⭐ 894 | 🐛 2 | 🌐 Python | 📅 2026-11-16 (👨‍💻 17 · 🔀 50 · 📋 56 - 1% open · ⏱️ 16.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/natsukium/mcp-servers-nix">mcp-servers-nix</a></b> (🥈15 ·  ⭐ 320) - A Nix-based configuration framework for Model Control Protocol (MCP) servers with ready-to-use packages. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/natsukium/mcp-servers-nix) ⭐ 320 | 🐛 14 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 13 · 🔀 39 · 📋 26 - 30% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/natsukium/mcp-servers-nix) ⭐ 320 | 🐛 14 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 13 · 🔀 39 · 📋 26 - 30% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Kyure-A/agent-skills-nix">agent-skills-nix</a></b> (🥉11 ·  ⭐ 290) - Declarative management of Agent Skills on Nix with flake-pinned sources, discovery, selection, bundling, and Home.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -785,7 +785,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/YPares/rigup.nix">rigup.nix</a></b> (🥉10 ·  ⭐ 100) - AI agents and Nix: parametrable skills/instructions and tools, packaged together in a reproducible and modular fashion. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/YPares/rigup.nix) ⭐ 100 | 🐛 0 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 7 · 🔀 5 · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/YPares/rigup.nix) ⭐ 100 | 🐛 0 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 7 · 🔀 5 · ⏱️ 29.11.2026)
 
 </details>
 <details><summary>Show 1 hidden projects...</summary>
@@ -803,22 +803,22 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/jetify-com/devbox">Devbox</a></b> (🥇30 ·  ⭐ 12K) - Instant, portable, and predictable development environments. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/jetify-com/devbox) ⭐ 12,494 | 🐛 471 | 🌐 Go | 📅 2026-11-29 (👨‍💻 110 · 🔀 370 · 📥 5M · 📋 930 - 45% open · ⏱️ 23.11.2026)
+* [GitHub](https://github.com/jetify-com/devbox) ⭐ 12,496 | 🐛 474 | 🌐 Go | 📅 2026-12-02 (👨‍💻 110 · 🔀 370 · 📥 5M · 📋 930 - 45% open · ⏱️ 23.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/cachix/devenv">devenv</a></b> (🥇27 ·  ⭐ 7.9K) - A Nix-based tool for creating developer shell environments quickly and reproducibly. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/cachix/devenv) ⭐ 7,869 | 🐛 405 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 340 · 🔀 600 · 📦 1 · 📋 1.7K - 19% open · ⏱️ 27.11.2026)
+* [GitHub](https://github.com/cachix/devenv) ⭐ 7,872 | 🐛 405 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 340 · 🔀 600 · 📦 1 · 📋 1.7K - 19% open · ⏱️ 27.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/flox/flox">flox</a></b> (🥇23 ·  ⭐ 4.2K) - Manage and share development environments, package projects, and publish artifacts anywhere. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code></summary>
 
-* [GitHub](https://github.com/flox/flox) ⭐ 4,225 | 🐛 477 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 84 · 🔀 140 · 📥 130 · 📋 1.8K - 21% open · ⏱️ 27.11.2026)
+* [GitHub](https://github.com/flox/flox) ⭐ 4,227 | 🐛 474 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 84 · 🔀 140 · 📥 130 · 📋 1.8K - 21% open · ⏱️ 27.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nix-direnv">nix-direnv</a></b> (🥇23 ·  ⭐ 2.8K) - A fast loader and flake-compliant configuration for the direnv environment auto-loader. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nix-direnv) ⭐ 2,834 | 🐛 12 | 🌐 Shell | 📅 2026-11-30 (👨‍💻 93 · 🔀 150 · 📋 240 - 2% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/nix-community/nix-direnv) ⭐ 2,835 | 🐛 12 | 🌐 Shell | 📅 2026-11-30 (👨‍💻 93 · 🔀 150 · 📋 240 - 2% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Mic92/nixpkgs-review">nixpkgs-review</a></b> (🥇21 ·  ⭐ 650) - The best tool to verify that a pull-request in Nixpkgs is building properly. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -828,12 +828,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixd">nixd</a></b> (🥇20 ·  ⭐ 1.5K) - Nix language server, based on Nix libraries. <code><a href="http://bit.ly/37RvQcA">❗️LGPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nixd) ⭐ 1,525 | 🐛 111 | 🌐 C++ | 📅 2026-11-30 (👨‍💻 68 · 🔀 86 · 📋 330 - 26% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/nix-community/nixd) ⭐ 1,526 | 🐛 111 | 🌐 C++ | 📅 2026-11-30 (👨‍💻 68 · 🔀 86 · 📋 330 - 26% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Mic92/nix-update">nix-update</a></b> (🥇20 ·  ⭐ 920) - Update versions/source hashes of nix packages. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/Mic92/nix-update) ⭐ 921 | 🐛 59 | 🌐 Python | 📅 2026-11-29 (👨‍💻 88 · 🔀 120 · 📋 160 - 32% open · ⏱️ 22.11.2026)
+* [GitHub](https://github.com/Mic92/nix-update) ⭐ 922 | 🐛 54 | 🌐 Python | 📅 2026-12-02 (👨‍💻 88 · 🔀 120 · 📋 160 - 32% open · ⏱️ 22.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nix-ld">nix-ld</a></b> (🥇19 ·  ⭐ 1.8K) - Run unpatched dynamic binaries on NixOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -848,22 +848,22 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/juspay/services-flake">services-flake</a></b> (🥇18 ·  ⭐ 780) - A NixOS-like service configuration framework for Nix flakes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/juspay/services-flake) ⭐ 783 | 🐛 61 | 🌐 Nix | 📅 2026-11-29 (👨‍💻 39 · 🔀 70 · 📋 140 - 30% open · ⏱️ 08.11.2026)
+* [GitHub](https://github.com/juspay/services-flake) ⭐ 784 | 🐛 61 | 🌐 Nix | 📅 2026-11-29 (👨‍💻 39 · 🔀 70 · 📋 140 - 30% open · ⏱️ 08.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/numtide/treefmt-nix">treefmt-nix</a></b> (🥇18 ·  ⭐ 670) - A formatter that allows formatting all your project files with a single command, all via a single `.nix` file. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/numtide/treefmt-nix) ⭐ 670 | 🐛 90 | 🌐 Nix | 📅 2026-11-28 (👨‍💻 150 · 🔀 180 · 📋 140 - 36% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/numtide/treefmt-nix) ⭐ 671 | 🐛 90 | 🌐 Nix | 📅 2026-11-28 (👨‍💻 150 · 🔀 180 · 📋 140 - 36% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Mic92/nix-fast-build">nix-fast-build</a></b> (🥇18 ·  ⭐ 580 · 📉) - Combine the power of nix-eval-jobs with nix-output-monitor to speed-up your evaluation and building process. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/Mic92/nix-fast-build) ⭐ 577 | 🐛 6 | 🌐 Python | 📅 2026-12-01 (👨‍💻 27 · 🔀 43 · 📥 340 · 📋 58 - 6% open · ⏱️ 22.11.2026)
+* [GitHub](https://github.com/Mic92/nix-fast-build) ⭐ 578 | 🐛 6 | 🌐 Python | 📅 2026-12-01 (👨‍💻 27 · 🔀 43 · 📥 340 · 📋 58 - 6% open · ⏱️ 22.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/rnix-parser">rnix-parser</a></b> (🥇18 ·  ⭐ 500 · 📉) - A Nix parser written in Rust. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/rnix-parser) ⭐ 498 | 🐛 12 | 🌐 Nix | 📅 2026-10-31 (👨‍💻 35 · 🔀 53 · 📦 2 · 📋 59 - 11% open · ⏱️ 28.10.2026)
+* [GitHub](https://github.com/NixOS/rnix-parser) ⭐ 499 | 🐛 12 | 🌐 Nix | 📅 2026-10-31 (👨‍💻 35 · 🔀 53 · 📦 2 · 📋 59 - 11% open · ⏱️ 28.10.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/numtide/devshell">devshell</a></b> (🥈17 ·  ⭐ 1.6K) - `mkShell` with extra bits and a toml config option to be able to onboard non-nix users. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -878,7 +878,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/harmonia">harmonia</a></b> (🥈17 ·  ⭐ 670) - Nix binary cache implemented in Rust. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/nix-community/harmonia) ⭐ 668 | 🐛 47 | 🌐 Rust | 📅 2026-11-29 (👨‍💻 39 · 🔀 44 · 📋 34 - 8% open · ⏱️ 23.11.2026)
+* [GitHub](https://github.com/nix-community/harmonia) ⭐ 670 | 🐛 47 | 🌐 Rust | 📅 2026-11-29 (👨‍💻 39 · 🔀 44 · 📋 34 - 8% open · ⏱️ 23.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/andir/npins">npins</a></b> (🥈17 ·  ⭐ 590) - A simple tool for handling different types of dependencies in a Nix project. <code><a href="https://tldrlegal.com/search?q=EUPL-1.2">❗️EUPL-1.2</a></code></summary>
@@ -888,22 +888,22 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/tree-sitter-nix">tree-sitter-nix</a></b> (🥈17 ·  ⭐ 240) - Nix grammar for tree-sitter. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/tree-sitter-nix) ⭐ 243 | 🐛 28 | 🌐 JavaScript | 📅 2026-11-30 (👨‍💻 23 · 🔀 56 · 📦 23 · 📋 52 - 38% open · ⏱️ 27.11.2026)
+* [GitHub](https://github.com/nix-community/tree-sitter-nix) ⭐ 243 | 🐛 28 | 🌐 JavaScript | 📅 2026-12-02 (👨‍💻 23 · 🔀 56 · 📦 23 · 📋 52 - 38% open · ⏱️ 27.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/oxalica/nil">nil</a></b> (🥈16 ·  ⭐ 1.9K) - NIx Language server, an incremental analysis assistent for writing in Nix. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/oxalica/nil) ⭐ 1,934 | 🐛 38 | 🌐 Rust | 📅 2026-07-26 (👨‍💻 35 · 🔀 73 · 📋 120 - 25% open · ⏱️ 26.07.2026)
+* [GitHub](https://github.com/oxalica/nil) ⭐ 1,933 | 🐛 38 | 🌐 Rust | 📅 2026-07-26 (👨‍💻 35 · 🔀 73 · 📋 120 - 25% open · ⏱️ 26.07.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/hercules-ci/flake-parts">flake.parts</a></b> (🥈16 ·  ⭐ 1.5K) - Minimal Nix modules framework for Flakes: split your flakes into modules and get things done with community modules. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/hercules-ci/flake-parts) ⭐ 1,531 | 🐛 75 | 🌐 Nix | 📅 2026-11-01 (👨‍💻 27 · 🔀 86 · 📋 130 - 46% open · ⏱️ 01.11.2026)
+* [GitHub](https://github.com/hercules-ci/flake-parts) ⭐ 1,533 | 🐛 75 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 27 · 🔀 86 · 📋 130 - 46% open · ⏱️ 01.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/cachix/cachix">cachix</a></b> (🥈16 ·  ⭐ 1.1K) - Command line client for Nix binary cache hosting. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/cachix/cachix) ⭐ 1,148 | 🐛 123 | 🌐 Haskell | 📅 2026-12-01 (👨‍💻 25 · 🔀 59 · 📋 380 - 30% open · ⏱️ 26.11.2026)
+* [GitHub](https://github.com/cachix/cachix) ⭐ 1,148 | 🐛 123 | 🌐 Haskell | 📅 2026-12-02 (👨‍💻 25 · 🔀 59 · 📋 380 - 30% open · ⏱️ 26.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/hercules-ci/arion">Arion</a></b> (🥈16 ·  ⭐ 930) - Run `docker-compose` with help from Nix/NixOS. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
@@ -913,17 +913,17 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/lorri">lorri</a></b> (🥈16 ·  ⭐ 880 · 💤) - A much better `nix-shell` for development that augments direnv. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/lorri) ⭐ 878 | 🐛 25 | 🌐 Go | 📅 2026-04-29 (👨‍💻 59 · 🔀 29 · 📋 78 - 30% open · ⏱️ 29.04.2026)
+* [GitHub](https://github.com/nix-community/lorri) ⭐ 879 | 🐛 25 | 🌐 Go | 📅 2026-04-29 (👨‍💻 59 · 🔀 29 · 📋 78 - 30% open · ⏱️ 29.04.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nixpkgs-update">nixpkgs-update</a></b> (🥈16 ·  ⭐ 630) - Semi-automatic updating of nixpkgs packages. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nixpkgs-update) ⭐ 631 | 🐛 132 | 🌐 Haskell | 📅 2026-11-30 (👨‍💻 64 · 🔀 110 · 📋 320 - 38% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/NixOS/nixpkgs-update) ⭐ 630 | 🐛 132 | 🌐 Haskell | 📅 2026-12-01 (👨‍💻 64 · 🔀 110 · 📋 320 - 38% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nmattia/niv">niv</a></b> (🥈15 ·  ⭐ 1.9K) - Easy dependency management for Nix projects with package pinning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nmattia/niv) ⭐ 1,870 | 🐛 87 | 🌐 Haskell | 📅 2026-11-24 (👨‍💻 38 · 🔀 74 · 📋 190 - 39% open · ⏱️ 24.11.2026)
+* [GitHub](https://github.com/nmattia/niv) ⭐ 1,871 | 🐛 87 | 🌐 Haskell | 📅 2026-11-24 (👨‍💻 38 · 🔀 74 · 📋 190 - 39% open · ⏱️ 24.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/numtide/flake-utils">flake-utils</a></b> (🥈15 ·  ⭐ 1.7K) - Pure Nix flake utility functions to help with writing flakes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -958,12 +958,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/robotnix">robotnix</a></b> (🥉13 ·  ⭐ 820) - A declarative and reproducible build system for Android (AOSP) images. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/nix-community/robotnix) ⭐ 822 | 🐛 80 | 🌐 Nix | 📅 2026-10-25 (👨‍💻 33 · 🔀 98 · 📋 140 - 44% open · ⏱️ 29.05.2026)
+* [GitHub](https://github.com/nix-community/robotnix) ⭐ 823 | 🐛 80 | 🌐 Nix | 📅 2026-10-25 (👨‍💻 33 · 🔀 98 · 📋 140 - 44% open · ⏱️ 29.05.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/haumea">haumea</a></b> (🥉13 ·  ⭐ 420) - Filesystem-based module system for the Nix language similar to traditional programming languages, with support for.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/haumea) ⭐ 422 | 🐛 15 | 🌐 Nix | 📅 2026-10-21 (👨‍💻 4 · 🔀 11 · 📋 14 - 71% open · ⏱️ 23.08.2026)
+* [GitHub](https://github.com/nix-community/haumea) ⭐ 423 | 🐛 15 | 🌐 Nix | 📅 2026-10-21 (👨‍💻 4 · 🔀 11 · 📋 14 - 71% open · ⏱️ 23.08.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/flakelight">flakelight</a></b> (🥉13 ·  ⭐ 410) - A modular flake framework aiming to minimize boilerplate. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -973,7 +973,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/loqusion/typix">Typix</a></b> (🥉13 ·  ⭐ 330) - Deterministic Typst compilation with Nix. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/loqusion/typix) ⭐ 329 | 🐛 8 | 🌐 Nix | 📅 2026-11-22 (👨‍💻 7 · 🔀 14 · 📋 17 - 35% open · ⏱️ 22.11.2026)
+* [GitHub](https://github.com/loqusion/typix) ⭐ 330 | 🐛 8 | 🌐 Nix | 📅 2026-11-22 (👨‍💻 7 · 🔀 14 · 📋 17 - 35% open · ⏱️ 22.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/juspay/omnix">omnix</a></b> (🥉13 ·  ⭐ 280) - A Nix companion to improve developer experience. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
@@ -988,7 +988,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixdoc">nixdoc</a></b> (🥉13 ·  ⭐ 180) - Tool to generate documentation for Nix library functions. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nixdoc) ⭐ 175 | 🐛 15 | 🌐 Rust | 📅 2026-07-13 (👨‍💻 14 · 🔀 15 · 📋 31 - 32% open · ⏱️ 13.07.2026)
+* [GitHub](https://github.com/nix-community/nixdoc) ⭐ 176 | 🐛 15 | 🌐 Rust | 📅 2026-07-13 (👨‍💻 14 · 🔀 15 · 📋 31 - 32% open · ⏱️ 13.07.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nix-unit">nix-unit</a></b> (🥉13 ·  ⭐ 150) - Unit testing for Nix code. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
@@ -1033,7 +1033,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/numtide/nix-filter">nix-filter</a></b> (🥉9 ·  ⭐ 250) - A small self-contained source filtering lib. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/numtide/nix-filter) ⭐ 252 | 🐛 8 | 🌐 Nix | 📅 2026-10-13 (👨‍💻 12 · 🔀 17 · 📋 15 - 46% open · ⏱️ 13.10.2026)
+* [GitHub](https://github.com/numtide/nix-filter) ⭐ 253 | 🐛 8 | 🌐 Nix | 📅 2026-10-13 (👨‍💻 12 · 🔀 17 · 📋 15 - 46% open · ⏱️ 13.10.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/templates">templates</a></b> (🥉9 ·  ⭐ 160) - Project templates for many languages using Nix flakes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1112,7 +1112,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/arnarg/nixidy">nixidy</a></b> (🥇17 ·  ⭐ 420) - Kubernetes GitOps with Nix and Argo CD. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/arnarg/nixidy) ⭐ 416 | 🐛 1 | 🌐 Nix | 📅 2026-11-17 (👨‍💻 20 · 🔀 29 · 📦 2 · 📋 45 - 2% open · ⏱️ 17.11.2026)
+* [GitHub](https://github.com/arnarg/nixidy) ⭐ 417 | 🐛 1 | 🌐 Nix | 📅 2026-11-17 (👨‍💻 20 · 🔀 29 · 📦 2 · 📋 45 - 2% open · ⏱️ 17.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Platonic-Systems/process-compose-flake">process-compose-flake</a></b> (🥈13 ·  ⭐ 210) - A flake-parts module to spin up processes for development by leveraging process-compose. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1159,32 +1159,32 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/nickel-lang/nickel">nickel</a></b> (🥇26 ·  ⭐ 3K) - Better configuration for less. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nickel-lang/nickel) ⭐ 3,047 | 🐛 172 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 100 · 🔀 130 · 📥 210K · 📋 730 - 20% open · ⏱️ 26.11.2026)
+* [GitHub](https://github.com/nickel-lang/nickel) ⭐ 3,047 | 🐛 174 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 100 · 🔀 130 · 📥 210K · 📋 730 - 20% open · ⏱️ 26.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/ican-group/haskell.nix">haskell.nix</a></b> (🥇26 ·  ⭐ 630 · 📈) - Alternative Haskell Infrastructure for Nixpkgs. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/ican-group/haskell.nix) ⭐ 634 | 🐛 32 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 170 · 🔀 260 · 📥 52K · 📋 980 - 2% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/ican-group/haskell.nix) ⭐ 634 | 🐛 21 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 170 · 🔀 260 · 📥 52K · 📋 980 - 2% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/ipetkov/crane">crane</a></b> (🥇20 ·  ⭐ 1.5K) - A Nix library for building Cargo projects with incremental artifact caching. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/ipetkov/crane) ⭐ 1,515 | 🐛 42 | 🌐 Nix | 📅 2026-11-18 (👨‍💻 80 · 🔀 140 · 📋 320 - 10% open · ⏱️ 18.11.2026)
+* [GitHub](https://github.com/ipetkov/crane) ⭐ 1,516 | 🐛 42 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 80 · 🔀 140 · 📋 320 - 10% open · ⏱️ 18.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/oxalica/rust-overlay">rust-overlay</a></b> (🥇19 ·  ⭐ 1.6K) - Pure and reproducible nix overlay of binary distributed Rust toolchains. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/oxalica/rust-overlay) ⭐ 1,592 | 🐛 26 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 28 · 🔀 87 · 📋 180 - 10% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/oxalica/rust-overlay) ⭐ 1,593 | 🐛 26 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 28 · 🔀 87 · 📋 180 - 10% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/crate2nix">crate2nix</a></b> (🥇19 ·  ⭐ 530) - rebuild only changed crates in CI with crate2nix and nix. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/crate2nix) ⭐ 527 | 🐛 152 | 🌐 Nix | 📅 2026-11-25 (👨‍💻 61 · 🔀 120 · 📦 51 · 📋 220 - 45% open · ⏱️ 28.09.2026)
+* [GitHub](https://github.com/nix-community/crate2nix) ⭐ 527 | 🐛 73 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 61 · 🔀 120 · 📦 51 · 📋 220 - 45% open · ⏱️ 28.09.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/fenix">fenix</a></b> (🥈18 ·  ⭐ 1.1K) - Rust toolchains and Rust analyzer nightly for nix. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/fenix) ⭐ 1,147 | 🐛 41 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 36 · 🔀 68 · 📋 120 - 31% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/nix-community/fenix) ⭐ 1,146 | 🐛 41 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 36 · 🔀 68 · 📋 120 - 31% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/haskell-nix/hnix">hnix</a></b> (🥈18 ·  ⭐ 840 · 💤) - A Haskell re-implementation of the Nix expression language. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
@@ -1194,7 +1194,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/tadfisher/android-nixpkgs">android-nixpkgs</a></b> (🥈16 ·  ⭐ 440) - Nix-packaged Android SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/tadfisher/android-nixpkgs) ⭐ 436 | 🐛 32 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 18 · 🔀 46 · 📋 67 - 47% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/tadfisher/android-nixpkgs) ⭐ 436 | 🐛 32 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 18 · 🔀 46 · 📋 67 - 47% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/cabal2nix">cabal2nix</a></b> (🥈16 ·  ⭐ 400) - Converts a Cabal file into a Nix build expression. <code>❗Unlicensed</code></summary>
@@ -1209,7 +1209,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/90-008/nix-cargo-integration">nix-cargo-integration</a></b> (🥈16 ·  ⭐ 220) - Library to easily and effortlessly integrate Cargo projects with Nix. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/90-008/nix-cargo-integration) ⭐ 217 | 🐛 5 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 16 · 🔀 27 · 📋 89 - 5% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/90-008/nix-cargo-integration) ⭐ 217 | 🐛 5 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 16 · 🔀 27 · 📋 89 - 5% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/pyproject-nix/uv2nix">uv2nix</a></b> (🥈15 ·  ⭐ 800) - Ingest uv workspaces using Nix. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1244,7 +1244,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/tvlfyi/tvix">tvix</a></b> (🥈13 ·  ⭐ 1.1K) - Tvix - A Rust implementation of Nix. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/tvlfyi/tvix) ⭐ 1,125 | 🐛 0 | 🌐 Rust | 📅 2026-11-29 (👨‍💻 51 · 🔀 20 · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/tvlfyi/tvix) ⭐ 1,127 | 🐛 0 | 🌐 Rust | 📅 2026-11-29 (👨‍💻 51 · 🔀 20 · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/pyproject-nix/pyproject.nix">pyproject.nix</a></b> (🥈13 ·  ⭐ 330) - A collection of Nix utilities to work with Python projects. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1305,7 +1305,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 <details><summary>Show 29 hidden projects...</summary>
 
 * <b>[haskell-nix](https://github.com/Gabriella439/haskell-nix) ⭐ 1,174 | 🐛 28 | 🌐 Nix | 📅 2023-09-22</b> (🥉12 ·  ⭐ 1.2K · 💀) - Nix and Haskell in production. <code>❗Unlicensed</code>
-* <b>[poetry2nix](https://github.com/nix-community/poetry2nix) ⭐ 921 | 🐛 187 | 🌐 Nix | 📅 2026-12-01</b> (🥇20 ·  ⭐ 920 · 💀) - Build Python packages directly from Poetrys `poetry.lock` files. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+* <b>[poetry2nix](https://github.com/nix-community/poetry2nix) ⭐ 921 | 🐛 187 | 🌐 Nix | 📅 2026-12-02</b> (🥇20 ·  ⭐ 920 · 💀) - Build Python packages directly from Poetrys `poetry.lock` files. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 * <b>[mach-nix](https://github.com/DavHau/mach-nix) ⭐ 885 | 🐛 214 | 🌐 Python | 📅 2024-05-20</b> (🥈17 ·  ⭐ 880 · 💀) - Create highly reproducible python environments. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 * <b>[node2nix](https://github.com/svanderburg/node2nix) ⭐ 593 | 🐛 132 | 🌐 Nix | 📅 2024-11-18</b> (🥈16 ·  ⭐ 590 · 💀) - Generate Nix expression from a `package.json` (or `package-lock.json`) (to be stored as files). <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 * <b>[cargo2nix](https://github.com/cargo2nix/cargo2nix) ⭐ 469 | 🐛 79 | 🌐 Nix | 📅 2025-06-19</b> (🥈15 ·  ⭐ 470 · 💀) - Granular builds of Rust projects for Nix. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
@@ -1345,42 +1345,42 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/nix-community/home-manager">Home Manager</a></b> (🥇27 ·  ⭐ 11K) - Manage your user configuration just like NixOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/home-manager) ⭐ 10,584 | 🐛 996 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 1.8K · 🔀 2.5K · 📋 3.3K - 21% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/nix-community/home-manager) ⭐ 10,588 | 🐛 993 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 1.8K · 🔀 2.5K · 📋 3.3K - 21% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/NixOS-WSL">NixOS-WSL</a></b> (🥇25 ·  ⭐ 3.2K) - Modules for running NixOS on the Windows Subsystem for Linux. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/NixOS-WSL) ⭐ 3,180 | 🐛 57 | 🌐 Nix | 📅 2026-11-23 (👨‍💻 61 · 🔀 160 · 📥 94K · 📋 270 - 13% open · ⏱️ 11.11.2026)
+* [GitHub](https://github.com/nix-community/NixOS-WSL) ⭐ 3,182 | 🐛 57 | 🌐 Nix | 📅 2026-11-23 (👨‍💻 61 · 🔀 160 · 📥 94K · 📋 270 - 13% open · ⏱️ 11.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nixos-hardware">nixos-hardware</a></b> (🥇23 ·  ⭐ 3.4K) - A collection of NixOS modules covering hardware quirks. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nixos-hardware) ⭐ 3,375 | 🐛 346 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 570 · 🔀 990 · 📥 2K · 📋 470 - 41% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/NixOS/nixos-hardware) ⭐ 3,378 | 🐛 346 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 570 · 🔀 990 · 📥 2K · 📋 470 - 41% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-darwin/nix-darwin">nix-darwin</a></b> (🥇22 ·  ⭐ 6.1K) - Manage macOS configuration just like on NixOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-darwin/nix-darwin) ⭐ 6,114 | 🐛 489 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 300 · 🔀 670 · 📋 870 - 36% open · ⏱️ 27.11.2026)
+* [GitHub](https://github.com/nix-darwin/nix-darwin) ⭐ 6,116 | 🐛 491 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 300 · 🔀 670 · 📋 870 - 36% open · ⏱️ 27.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/lanzaboote">lanzaboote</a></b> (🥈20 ·  ⭐ 1.9K · 📉) - Secure Boot for NixOS. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/lanzaboote) ⭐ 1,944 | 🐛 45 | 🌐 Rust | 📅 2026-11-30 (👨‍💻 57 · 🔀 120 · 📋 200 - 16% open · ⏱️ 14.11.2026)
+* [GitHub](https://github.com/nix-community/lanzaboote) ⭐ 1,947 | 🐛 46 | 🌐 Rust | 📅 2026-11-30 (👨‍💻 57 · 🔀 120 · 📋 200 - 16% open · ⏱️ 14.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/fort-nix/nix-bitcoin">nix-bitcoin</a></b> (🥈20 ·  ⭐ 620 · 📉) - Modules and packages for Bitcoin nodes with higher-layer protocols with an emphasis on security. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/fort-nix/nix-bitcoin) ⭐ 616 | 🐛 61 | 🌐 Nix | 📅 2026-09-21 (👨‍💻 31 · 🔀 150 · 📥 9.1K · 📋 220 - 19% open · ⏱️ 21.09.2026)
+* [GitHub](https://github.com/fort-nix/nix-bitcoin) ⭐ 615 | 🐛 61 | 🌐 Nix | 📅 2026-09-21 (👨‍💻 31 · 🔀 150 · 📥 9.1K · 📋 220 - 19% open · ⏱️ 21.09.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Jovian-Experiments/Jovian-NixOS">Jovian-NixOS</a></b> (🥈18 ·  ⭐ 1K) - NixOS modules for gaming with Steam Deck compatibility. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/Jovian-Experiments/Jovian-NixOS) ⭐ 1,053 | 🐛 68 | 🌐 Nix | 📅 2026-11-28 (👨‍💻 25 · 🔀 90 · 📋 190 - 25% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/Jovian-Experiments/Jovian-NixOS) ⭐ 1,054 | 🐛 68 | 🌐 Nix | 📅 2026-11-28 (👨‍💻 25 · 🔀 90 · 📋 190 - 25% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/ibizaman/selfhostblocks">Self Host Blocks</a></b> (🥈18 ·  ⭐ 520) - Modular server management based on NixOS modules and focused on best practices. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/ibizaman/selfhostblocks) ⭐ 522 | 🐛 121 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 21 · 🔀 19 · 📋 200 - 56% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/ibizaman/selfhostblocks) ⭐ 522 | 🐛 122 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 21 · 🔀 19 · 📋 200 - 56% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/srvos">srvos</a></b> (🥈17 ·  ⭐ 1K) - NixOS profiles for servers. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1390,27 +1390,27 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/Infinidoge/nix-minecraft">nix-minecraft</a></b> (🥈16 ·  ⭐ 640) - An attempt to better support Minecraft-related content for the Nix ecosystem. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/Infinidoge/nix-minecraft) ⭐ 641 | 🐛 44 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 32 · 🔀 87 · 📋 110 - 32% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/Infinidoge/nix-minecraft) ⭐ 642 | 🐛 45 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 32 · 🔀 87 · 📋 110 - 32% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/musnix/musnix">musnix</a></b> (🥈15 ·  ⭐ 980) - Do real-time audio work in NixOS. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-* [GitHub](https://github.com/musnix/musnix) ⭐ 982 | 🐛 15 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 40 · 🔀 62 · 📋 71 - 19% open · ⏱️ 02.11.2026)
+* [GitHub](https://github.com/musnix/musnix) ⭐ 982 | 🐛 13 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 40 · 🔀 62 · 📋 71 - 19% open · ⏱️ 02.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixos-facter">nixos-facter</a></b> (🥈15 ·  ⭐ 740) - Declarative hardware configuration for NixOS. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/nix-community/nixos-facter) ⭐ 737 | 🐛 71 | 🌐 Go | 📅 2026-11-30 (👨‍💻 15 · 🔀 23 · 📋 120 - 50% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/nix-community/nixos-facter) ⭐ 738 | 🐛 71 | 🌐 Go | 📅 2026-12-01 (👨‍💻 15 · 🔀 23 · 📋 120 - 50% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/feel-co/hjem">hjem</a></b> (🥈15 ·  ⭐ 720) - Streamlined, elegant $HOME management with Nix. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-* [GitHub](https://github.com/feel-co/hjem) ⭐ 722 | 🐛 23 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 20 · 🔀 30 · 📋 58 - 29% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/feel-co/hjem) ⭐ 723 | 🐛 23 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 20 · 🔀 30 · 📋 58 - 29% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nix-mineral">nix-mineral</a></b> (🥈15 ·  ⭐ 590) - Conveniently and reasonably harden NixOS. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nix-mineral) ⭐ 593 | 🐛 36 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 17 · 🔀 28 · 📋 120 - 29% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/nix-community/nix-mineral) ⭐ 594 | 🐛 36 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 17 · 🔀 28 · 📋 120 - 29% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/srid/nixos-unified">nixos-unified</a></b> (🥈15 ·  ⭐ 380) - Unify NixOS + nix-darwin + home-manager configuration in a single flake, while providing a consistent interface at DX.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1425,7 +1425,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/oddlama/nix-topology">nix-topology</a></b> (🥉14 ·  ⭐ 1K) - Generate infrastructure and network diagrams directly from your NixOS configuration. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/oddlama/nix-topology) ⭐ 1,036 | 🐛 20 | 🌐 Nix | 📅 2026-11-16 (👨‍💻 28 · 🔀 48 · 📋 30 - 40% open · ⏱️ 16.11.2026)
+* [GitHub](https://github.com/oddlama/nix-topology) ⭐ 1,037 | 🐛 20 | 🌐 Nix | 📅 2026-11-16 (👨‍💻 28 · 🔀 48 · 📋 30 - 40% open · ⏱️ 16.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/zhaofengli/nix-homebrew">nix-homebrew</a></b> (🥉14 ·  ⭐ 800) - Manages Homebrew installations on macOS using nix-darwin, with pinned versions and declarative tap management. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1445,12 +1445,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixGL">nixGL</a></b> (🥉13 ·  ⭐ 1.1K) - A wrapper tool for nix OpenGL application. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nixGL) ⭐ 1,053 | 🐛 100 | 🌐 Nix | 📅 2026-11-04 (👨‍💻 31 · 🔀 140 · 📋 140 - 56% open · ⏱️ 04.11.2026)
+* [GitHub](https://github.com/nix-community/nixGL) ⭐ 1,054 | 🐛 100 | 🌐 Nix | 📅 2026-11-04 (👨‍💻 31 · 🔀 140 · 📋 140 - 56% open · ⏱️ 04.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/lilyinstarlight/nixos-cosmic">nixos-cosmic</a></b> (🥉13 ·  ⭐ 650) - Flake for using COSMIC on NixOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/lilyinstarlight/nixos-cosmic) ⭐ 653 | 🐛 56 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 21 · 🔀 46 · 📋 160 - 28% open · ⏱️ 19.11.2026)
+* [GitHub](https://github.com/lilyinstarlight/nixos-cosmic) ⭐ 653 | 🐛 56 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 21 · 🔀 46 · 📋 160 - 28% open · ⏱️ 19.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/dns.nix">dns.nix</a></b> (🥉12 ·  ⭐ 200) - A Nix DSL for DNS zone files. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
@@ -1512,22 +1512,22 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/nix-community/stylix">Stylix</a></b> (🥇20 ·  ⭐ 2.5K) - System-wide colorscheming and typography for NixOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/stylix) ⭐ 2,479 | 🐛 306 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 220 · 🔀 370 · 📋 730 - 29% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/nix-community/stylix) ⭐ 2,481 | 🐛 306 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 220 · 🔀 370 · 📋 730 - 29% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/catppuccin/nix">catppuccin/nix</a></b> (🥈17 ·  ⭐ 780) - Catppuccin for Nix brings the soothing pastel aesthetics of the Catppuccin theme to your NixOS and home-manager.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/catppuccin/nix) ⭐ 775 | 🐛 40 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 99 · 🔀 120 · 📋 270 - 9% open · ⏱️ 27.11.2026)
+* [GitHub](https://github.com/catppuccin/nix) ⭐ 775 | 🐛 40 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 99 · 🔀 120 · 📋 270 - 9% open · ⏱️ 27.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/Gerg-L/spicetify-nix">spicetify-nix</a></b> (🥈14 ·  ⭐ 440) - A nix library for modifying spotify with spicetify. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/Gerg-L/spicetify-nix) ⭐ 439 | 🐛 6 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 40 · 🔀 47 · 📋 85 - 5% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/Gerg-L/spicetify-nix) ⭐ 440 | 🐛 6 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 40 · 🔀 47 · 📋 85 - 5% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/gytis-ivaskevicius/high-quality-nix-content">high-quality-nix-content</a></b> (🥉10 ·  ⭐ 400) - GitHub repository containing highest quality Nix/NixOS content. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/gytis-ivaskevicius/high-quality-nix-content) ⭐ 396 | 🐛 1 | 🌐 Nix | 📅 2026-05-19 (👨‍💻 19 · 🔀 24 · 📋 7 - 14% open · ⏱️ 19.05.2026)
+* [GitHub](https://github.com/gytis-ivaskevicius/high-quality-nix-content) ⭐ 397 | 🐛 1 | 🌐 Nix | 📅 2026-05-19 (👨‍💻 19 · 🔀 24 · 📋 7 - 14% open · ⏱️ 19.05.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/SenchoPens/base16.nix">base16.nix</a></b> (🥉10 ·  ⭐ 290) - Flake way to theme programs in base16 colorschemes, mustache template support included. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1555,27 +1555,27 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/nix-community/NUR">NUR</a></b> (🥇24 ·  ⭐ 2K) - Nix User Repositories. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/NUR) ⭐ 1,999 | 🐛 31 | 🌐 Python | 📅 2026-12-01 (👨‍💻 720 · 🔀 580 · 📋 140 - 14% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/nix-community/NUR) ⭐ 2,003 | 🐛 32 | 🌐 Python | 📅 2026-12-02 (👨‍💻 720 · 🔀 580 · 📋 140 - 14% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/chaotic-cx/nyx">chaotic-nyx</a></b> (🥇19 ·  ⭐ 800) - Daily bumped bleeding edge packages like `mesa_git` & others that arent yet in Nixpkgs. Created by the makers of.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/chaotic-cx/nyx) ⭐ 806 | 🐛 14 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 62 · 🔀 84 · 📋 150 - 3% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/chaotic-cx/nyx) ⭐ 806 | 🐛 9 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 62 · 🔀 84 · 📋 150 - 3% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/emacs-overlay">emacs-overlay</a></b> (🥇19 ·  ⭐ 640) - Bleeding edge Emacs overlay. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/nix-community/emacs-overlay) ⭐ 642 | 🐛 12 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 89 · 🔀 180 · 📋 310 - 1% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/nix-community/emacs-overlay) ⭐ 642 | 🐛 12 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 89 · 🔀 180 · 📋 310 - 1% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixpkgs-wayland">nixpkgs-wayland</a></b> (🥈18 ·  ⭐ 630) - Bleeding-edge Wayland packages. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/nix-community/nixpkgs-wayland) ⭐ 629 | 🐛 56 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 36 · 🔀 44 · 📋 240 - 21% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/nix-community/nixpkgs-wayland) ⭐ 630 | 🐛 56 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 36 · 🔀 44 · 📋 240 - 21% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/numtide/system-manager">System Manager</a></b> (🥈17 ·  ⭐ 1.8K) - A non-NixOS Linux system configuration tool built on Nix. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/numtide/system-manager) ⭐ 1,830 | 🐛 76 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 42 · 🔀 74 · 📋 120 - 35% open · ⏱️ 14.11.2026)
+* [GitHub](https://github.com/numtide/system-manager) ⭐ 1,832 | 🐛 76 | 🌐 Nix | 📅 2026-11-30 (👨‍💻 42 · 🔀 74 · 📋 120 - 35% open · ⏱️ 14.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/ngi-nix/ngipkgs">ngipkgs</a></b> (🥈14 ·  ⭐ 87) - Nix packages and services for projects supported through the NGI program. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1595,12 +1595,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixpkgs-xr">nixpkgs-xr</a></b> (🥈12 ·  ⭐ 110) - Automated packages for XR/AR/VR tools and apps for NixOS. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/nix-community/nixpkgs-xr) ⭐ 110 | 🐛 9 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 12 · 🔀 12 · 📋 38 - 18% open · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/nix-community/nixpkgs-xr) ⭐ 110 | 🐛 9 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 12 · 🔀 12 · 📋 38 - 18% open · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/bandithedoge/nixpkgs-firefox-darwin">nixpkgs-firefox-darwin</a></b> (🥈12 ·  ⭐ 72) - Automatically updated Firefox binary packages for macOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/bandithedoge/nixpkgs-firefox-darwin) ⭐ 72 | 🐛 3 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 11 · 🔀 9 · 📋 9 - 33% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/bandithedoge/nixpkgs-firefox-darwin) ⭐ 72 | 🐛 3 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 11 · 🔀 9 · 📋 9 - 33% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/jcszymansk/nixcasks">nixcasks</a></b> (🥉9 ·  ⭐ 92) - Homebrew casks, nixified. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1610,7 +1610,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/atahanyorganci/nix-casks">nix-casks</a></b> (🥉7 ·  ⭐ 29) - Transforms Homebrew casks into Nix derivations, enabling installation of macOS GUI applications without Homebrew. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/atahanyorganci/nix-casks) ⭐ 30 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 (👨‍💻 2 · 🔀 4 · 📋 13 - 38% open · ⏱️ 07.09.2026)
+* [GitHub](https://github.com/atahanyorganci/nix-casks) ⭐ 30 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-02 (👨‍💻 2 · 🔀 4 · 📋 13 - 38% open · ⏱️ 07.09.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/talon-nix">talon-nix</a></b> (🥉5 ·  ⭐ 38 · 💤) - Auto packaging for Talon Voice. <code>❗Unlicensed</code></summary>
@@ -1639,42 +1639,42 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/ryantm/agenix">agenix</a></b> (🥇19 ·  ⭐ 2.5K) - age-encrypted secrets for NixOS and Home manager. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code></summary>
 
-* [GitHub](https://github.com/ryantm/agenix) ⭐ 2,550 | 🐛 121 | 🌐 Nix | 📅 2026-11-27 (👨‍💻 66 · 🔀 160 · 📋 200 - 32% open · ⏱️ 27.11.2026)
+* [GitHub](https://github.com/ryantm/agenix) ⭐ 2,551 | 🐛 123 | 🌐 Nix | 📅 2026-11-27 (👨‍💻 66 · 🔀 160 · 📋 200 - 32% open · ⏱️ 27.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/vulnix">vulnix</a></b> (🥇18 ·  ⭐ 910) - Vulnerability (CVE) scanner for Nix/NixOS. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/vulnix) ⭐ 913 | 🐛 21 | 🌐 Python | 📅 2026-11-26 (👨‍💻 32 · 🔀 51 · 📦 3 · 📋 78 - 24% open · ⏱️ 12.11.2026)
+* [GitHub](https://github.com/nix-community/vulnix) ⭐ 914 | 🐛 21 | 🌐 Python | 📅 2026-11-26 (👨‍💻 32 · 🔀 51 · 📦 3 · 📋 78 - 24% open · ⏱️ 12.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/tiiuae/sbomnix">sbomnix</a></b> (🥇18 ·  ⭐ 360) - A suite of utilities to help with software supply chain challenges on nix targets. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/tiiuae/sbomnix) ⭐ 360 | 🐛 11 | 🌐 Python | 📅 2026-11-29 (👨‍💻 25 · 🔀 46 · 📥 990 · 📋 35 - 25% open · ⏱️ 24.11.2026)
+* [GitHub](https://github.com/tiiuae/sbomnix) ⭐ 360 | 🐛 11 | 🌐 Python | 📅 2026-12-02 (👨‍💻 25 · 🔀 46 · 📥 990 · 📋 35 - 25% open · ⏱️ 24.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nix-security-tracker">nix-security-tracker</a></b> (🥇18 ·  ⭐ 120) - Web service for managing information on vulnerabilities in software distributed through Nixpkgs. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/NixOS/nix-security-tracker) ⭐ 122 | 🐛 125 | 🌐 Python | 📅 2026-12-01 (👨‍💻 37 · 🔀 43 · 📋 400 - 25% open · ⏱️ 27.11.2026)
+* [GitHub](https://github.com/NixOS/nix-security-tracker) ⭐ 122 | 🐛 128 | 🌐 Python | 📅 2026-12-02 (👨‍💻 37 · 🔀 43 · 📋 400 - 25% open · ⏱️ 27.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/oddlama/agenix-rekey">agenix-rekey</a></b> (🥈15 ·  ⭐ 450) - An agenix extension adding secret generation and automatic rekeying using a YubiKey or master-identity. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/oddlama/agenix-rekey) ⭐ 453 | 🐛 35 | 🌐 Nix | 📅 2026-10-09 (👨‍💻 34 · 🔀 59 · 📋 89 - 31% open · ⏱️ 09.10.2026)
+* [GitHub](https://github.com/oddlama/agenix-rekey) ⭐ 454 | 🐛 35 | 🌐 Nix | 📅 2026-10-09 (👨‍💻 34 · 🔀 59 · 📋 89 - 31% open · ⏱️ 09.10.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nikstur/bombon">bombon</a></b> (🥈15 ·  ⭐ 160) - Nix CycloneDX Software Bills of Materials (SBOMs). <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nikstur/bombon) ⭐ 161 | 🐛 17 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 19 · 🔀 24 · 📋 32 - 25% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/nikstur/bombon) ⭐ 161 | 🐛 18 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 19 · 🔀 24 · 📋 32 - 25% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/fabaff/nix-security-box">nix-security-box</a></b> (🥈13 ·  ⭐ 420) - Tool set for Information security professionals and all others. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/fabaff/nix-security-box) ⭐ 419 | 🐛 2 | 🌐 Nix | 📅 2026-11-26 (🔀 23 · 📋 4 - 50% open · ⏱️ 26.11.2026)
+* [GitHub](https://github.com/fabaff/nix-security-box) ⭐ 419 | 🐛 2 | 🌐 Nix | 📅 2026-12-02 (🔀 23 · 📋 4 - 50% open · ⏱️ 26.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/schizofox/schizofox">schizofox</a></b> (🥉12 ·  ⭐ 290) - Hardened Firefox flake for the delusional and the schizophrenics. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-* [GitHub](https://github.com/schizofox/schizofox) ⭐ 293 | 🐛 10 | 🌐 Nix | 📅 2026-11-17 (👨‍💻 17 · 🔀 18 · 📋 41 - 21% open · ⏱️ 17.11.2026)
+* [GitHub](https://github.com/schizofox/schizofox) ⭐ 294 | 🐛 10 | 🌐 Nix | 📅 2026-11-17 (👨‍💻 17 · 🔀 18 · 📋 41 - 21% open · ⏱️ 17.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/tweag/genealogos">genealogos</a></b> (🥉12 ·  ⭐ 59) - A Nix sbom generator. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1684,12 +1684,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/oddlama/kanidm-provision">kanidm-provision</a></b> (🥉8 ·  ⭐ 110) - A small utility to help with kanidm provisioning. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/oddlama/kanidm-provision) ⭐ 109 | 🐛 18 | 🌐 Rust | 📅 2026-11-30 (👨‍💻 6 · 🔀 18 · 📋 26 - 34% open · ⏱️ 22.10.2026)
+* [GitHub](https://github.com/oddlama/kanidm-provision) ⭐ 109 | 🐛 20 | 🌐 Rust | 📅 2026-11-30 (👨‍💻 6 · 🔀 18 · 📋 26 - 34% open · ⏱️ 22.10.2026)
 
 </details>
 <details><summary>Show 7 hidden projects...</summary>
 
-* <b>[ragenix](https://github.com/yaxitech/ragenix) ⭐ 488 | 🐛 21 | 🌐 Rust | 📅 2026-11-29</b> (🥉12 ·  ⭐ 490 · 💀) - age-encrypted secrets for NixOS; drop-in replacement for agenix. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+* <b>[ragenix](https://github.com/yaxitech/ragenix) ⭐ 488 | 🐛 22 | 🌐 Rust | 📅 2026-12-02</b> (🥉12 ·  ⭐ 490 · 💀) - age-encrypted secrets for NixOS; drop-in replacement for agenix. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 * <b>[trustix](https://github.com/nix-community/trustix) ⭐ 377 | 🐛 42 | 🌐 Go | 📅 2024-08-15</b> (🥉11 ·  ⭐ 380 · 💀) - Distributed trust and reproducibility tracking for binary caches. <code>❗Unlicensed</code>
 * <b>[scalpel](https://github.com/polygon/scalpel) ⭐ 162 | 🐛 7 | 🌐 Nix | 📅 2022-06-19</b> (🥉6 ·  ⭐ 160 · 💀) - Minimally invasive safe secret provisioning to Nix-generated service config files. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 * <b>[shoji-nix](https://github.com/AdoPi/shoji-nix) ⭐ 114 | 🐛 0 | 🌐 Nix | 📅 2025-09-20</b> (🥉7 ·  ⭐ 110 · 💀) - Bundle and save your SSH keys with Nix. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code>
@@ -1708,12 +1708,12 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 <details><summary><b><a href="https://github.com/NotAShelf/nvf">nvf</a></b> (🥇23 ·  ⭐ 1.7K) - Highly modular, configurable, extensible and easy to use Neovim configuration in Nix. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/NotAShelf/nvf) ⭐ 1,674 | 🐛 123 | 🌐 Nix | 📅 2026-11-29 (👨‍💻 170 · 🔀 240 · 📋 520 - 17% open · ⏱️ 28.11.2026)
+* [GitHub](https://github.com/NotAShelf/nvf) ⭐ 1,675 | 🐛 124 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 170 · 🔀 240 · 📋 520 - 17% open · ⏱️ 28.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixvim">NixVim</a></b> (🥇21 ·  ⭐ 3K) - A NeoVim distribution built with Nix modules and Nixpkgs. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nixvim) ⭐ 2,995 | 🐛 161 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 300 · 🔀 400 · 📋 990 - 12% open · ⏱️ 17.11.2026)
+* [GitHub](https://github.com/nix-community/nixvim) ⭐ 2,996 | 🐛 162 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 300 · 🔀 400 · 📋 990 - 12% open · ⏱️ 17.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/nix-community/vscode-nix-ide">vscode-nix-ide</a></b> (🥈17 ·  ⭐ 520) - Nix language support for Visual Studio Code. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1728,7 +1728,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/neovim-nightly-overlay">neovim-nightly-overlay</a></b> (🥈15 ·  ⭐ 420) - Bleeding edge Neovim overlay. <code>❗Unlicensed</code></summary>
 
-* [GitHub](https://github.com/nix-community/neovim-nightly-overlay) ⭐ 419 | 🐛 2 | 🌐 Nix | 📅 2026-12-01 (👨‍💻 32 · 🔀 76 · 📋 95 - 1% open · ⏱️ 30.11.2026)
+* [GitHub](https://github.com/nix-community/neovim-nightly-overlay) ⭐ 419 | 🐛 2 | 🌐 Nix | 📅 2026-12-02 (👨‍💻 32 · 🔀 76 · 📋 95 - 1% open · ⏱️ 30.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixNeovim/NixNeovimPlugins">NixNeovimPlugins</a></b> (🥈15 ·  ⭐ 160) - Makes all neovim plugins available in nix (Auto updated). <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1738,7 +1738,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nix4vscode">nix4vscode</a></b> (🥉13 ·  ⭐ 140) - Nix overlay for VSCode. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nix4vscode) ⭐ 144 | 🐛 2 | 🌐 Rust | 📅 2026-12-01 (👨‍💻 16 · 🔀 13 · ⏱️ 29.11.2026)
+* [GitHub](https://github.com/nix-community/nix4vscode) ⭐ 144 | 🐛 3 | 🌐 Rust | 📅 2026-12-02 (👨‍💻 16 · 🔀 13 · ⏱️ 29.11.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/NixOS/nix-mode">nix-mode</a></b> (🥉12 ·  ⭐ 340) - An Emacs major mode for editing Nix expressions. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code></summary>
@@ -1786,7 +1786,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 </details>
 <details><summary><b><a href="https://github.com/nix-community/nixbsd">nixbsd</a></b> (🥈14 ·  ⭐ 1.1K) - An unofficial NixOS fork with a FreeBSD kernel. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-* [GitHub](https://github.com/nix-community/nixbsd) ⭐ 1,094 | 🐛 21 | 🌐 Nix | 📅 2026-10-15 (👨‍💻 8 · 🔀 41 · 📋 37 - 43% open · ⏱️ 15.10.2026)
+* [GitHub](https://github.com/nix-community/nixbsd) ⭐ 1,095 | 🐛 21 | 🌐 Nix | 📅 2026-10-15 (👨‍💻 8 · 🔀 41 · 📋 37 - 43% open · ⏱️ 15.10.2026)
 
 </details>
 <details><summary><b><a href="https://github.com/cleverca22/not-os">not-os</a></b> (🥉11 ·  ⭐ 1K) - An operating system generator, based on NixOS, that outputs a small read-only squashfs for a runit-based operating.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1817,7 +1817,7 @@ This curated list contains 410 awesome open-source projects with a total of 310K
 
 ## Related Resources
 
-* [**Awesome Nix**](https://github.com/nix-community/awesome-nix) ⭐ 5,565 | 🐛 31 | 📅 2026-11-24: A curated list of the best resources in the Nix community.
+* [**Awesome Nix**](https://github.com/nix-community/awesome-nix) ⭐ 5,566 | 🐛 31 | 📅 2026-11-24: A curated list of the best resources in the Nix community.
 * [**Nix stuff**](https://github.com/stars/h7x4/lists/nix-stuff): Projects related to Nix and NixOS.
 * [**Nixcademy Blog**](https://nixcademy.com/posts/): High quality guides and tutorials.
 * [**Best-of lists**](https://best-of.org): Discover other best-of lists with awesome open-source projects on all kinds of topics.
@@ -1839,4 +1839,4 @@ For more information on how to add or update projects, please read the [contribu
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
